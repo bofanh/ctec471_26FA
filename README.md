@@ -12,6 +12,7 @@ course teaches, so students can read every file.
 | `index.html` | Home: instructor, course description, course information |
 | `schedule.html` | Topics and reading by week |
 | `students.html` | Student Work: the gallery of cards |
+| `card.txt` | The blank card students download, fill in and put in their project folder |
 | `scripts/students.js` | **The list of student projects. The only file to edit when a student is added.** |
 | `scripts/gallery.js` | Draws the cards from the list |
 | `stylesheets/site.css` | One stylesheet for all pages |
@@ -38,29 +39,35 @@ or open the file on GitHub and click the pencil to edit it there.
 
 ## Add a student's project
 
-Each student sends six things: their name as they want it shown, the title of
-their site, a description, what they learned, what they used, and where the
-site is. `students.html` shows students the exact block to fill in.
+Students hand the project in on Canvas as one zip file. Inside the zip, next
+to `index.html`, is `card.txt`. Students download the blank one from the
+Student Work page. It has two parts: a yes-or-no line (may the project be
+listed here?) and a block of six lines: their name as they want it shown, the
+title of their site, a description, what they learned, what they used, and
+where the site is.
+
+For each student whose `card.txt` says yes:
 
 1. Open `scripts/students.js` (on GitHub: click the file, then the pencil).
-2. Paste the student's block just above the line marked `END OF LIST`.
+2. Paste the block from the student's `card.txt` just above the line marked
+   `END OF LIST`.
 3. Commit the change. The new card appears on the Student Work page.
 
-The `url` line can point to either of two places:
+The `url` line decides where the card's button goes:
 
-- **The student's own host**, for example `"https://theirname.github.io"`.
-  Nothing else to do.
-- **A folder inside this site.** Upload the student's project folder into
-  `students/`, for example `students/ada-lovelace/`, and write
-  `url: "students/ada-lovelace/index.html"`. Use lower-case folder names with
-  hyphens and no spaces.
+- **An address**, for example `"https://theirname.github.io"`: the student
+  published the site on their own host. Nothing else to do.
+- **Empty (`""`)**: the site is only in the zip file. Upload the student's
+  project folder into `students/`, for example `students/ada-lovelace/`, and
+  write `url: "students/ada-lovelace/index.html"`. Use lower-case folder names
+  with hyphens and no spaces. Leave `card.txt` out of the upload.
 
 When the first real project is in, delete the two example blocks from
 `scripts/students.js` and the folder `students/example-student/`.
 
 ## Before a student is listed
 
-This site is public: anyone can read it. Ask each student before adding them,
-use the name they choose, and leave out contact details. The instructor's
+This site is public: anyone can read it. Add only students whose `card.txt`
+says yes, use the name they choose, and leave out contact details. The instructor's
 office, office hours and e-mail on the home page come from the syllabus;
 remove them from `index.html` if they should not be public.

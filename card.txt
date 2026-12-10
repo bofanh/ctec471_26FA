@@ -1,0 +1,33 @@
+CTEC 471 - Student Work card
+============================
+Fill this file in, save it inside your project folder next to index.html,
+then zip the folder and submit the zip file on Canvas.
+
+
+PART 1 - MAY YOUR PROJECT BE LISTED ON THE PUBLIC CLASS SITE?
+
+Write yes or no after the colon.
+
+LIST MY PROJECT:
+
+
+PART 2 - YOUR CARD (only if you wrote yes)
+
+Change only the text between the quotation marks.
+Keep the quotation marks and the commas.
+Everything here is public. Write your name the way you want it shown.
+
+{
+  name: "Your Name",
+  project: "The title of your site",
+  description: "One or two sentences: what is the site, and who is it for?",
+  learned: "One or two sentences: what did you learn by building it?",
+  used: ["HTML5 sections", "CSS grid", "Form", "JavaScript"],
+  url: ""
+},
+
+About the url line:
+  - Leave it as "" if your site is only in the zip file.
+    It will be placed inside the class site.
+  - If you published the site yourself, put its address there,
+    for example "https://yourname.github.io"
