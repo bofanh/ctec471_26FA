@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- CTEC 471 course site - schedule page: one table, built as in Week 8
+     (caption first, thead and tbody, ids on the column headers and a
+     headers attribute on every data cell). -->
+<head>
+  <title>Schedule - CTEC 471</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="stylesheets/site.css">
+  <link rel="icon" href="IMG/471.ico" type="image/x-icon">
+</head>
+<body>
+
+  <header class="siteHeader">
+    <a class="brand" href="index.html"><img src="IMG/471.png" width="32" height="32" alt="">CTEC 471</a>
+    <nav id="navigation">
+      <a href="index.html">Home</a>
+      <a href="schedule.html" class="current">Schedule</a>
+      <a href="students.html">Student Work</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1 id="banner">Schedule</h1>
+    <p class="term">Fall 2026 &middot; topics and reading by week</p>
+
+    <p>
+      Reading refers to chapters of <cite>HTML &amp; CSS: Design and Build Websites</cite> by Jon Duckett.
+      Class dates and any changes to this plan are announced on Canvas.
+    </p>
+
+    <div class="tableBox">
+    <table>
+      <caption>Topics and reading, weeks 1 to 15</caption>
+      <thead>
+        <tr>
+          <th id="week" class="weekColumn">Week</th>
+          <th id="topic">Topic</th>
+          <th id="reading">Reading</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td headers="week">1</td><td headers="topic">Setup &amp; Introduction</td><td headers="reading">Introduction; Ch. 1 (Structure)</td></tr>
+        <tr><td headers="week">2</td><td headers="topic">Creating an HTML document: Elements, Attributes, Paragraphs, Block level Elements, Lists, Sections, Anchors and Hypertext links</td><td headers="reading">Ch. 2&ndash;4 (Text; Lists; Links)</td></tr>
+        <tr><td headers="week">3</td><td headers="topic">Selecting Color and Text with CSS</td><td headers="reading">Ch. 10&ndash;12 (Introducing CSS; Color; Text)</td></tr>
+        <tr><td headers="week">4</td><td headers="topic">Visual Elements and Graphics</td><td headers="reading">Ch. 5 (Images), Ch. 16 (Images in CSS)</td></tr>
+        <tr><td headers="week">5</td><td headers="topic">Review and Exam #1</td><td headers="reading"></td></tr>
+        <tr><td headers="week">6</td><td headers="topic">Creating Templates, Print Layout</td><td headers="reading">Ch. 17 (HTML5 Layout), Ch. 18 (Process &amp; Design)</td></tr>
+        <tr><td headers="week">7</td><td headers="topic">CSS Box, Float, Margin, Advanced Lists, Advanced Links, Fragments</td><td headers="reading">Ch. 13&ndash;15 (Boxes; Lists, Tables &amp; Forms; Layout)</td></tr>
+        <tr><td headers="week">8</td><td headers="topic">Two/Three Column Layout, Image Gallery, Tables</td><td headers="reading">Ch. 6 (Tables), Ch. 15 (Layout)</td></tr>
+        <tr><td headers="week">9</td><td headers="topic">HTML Forms &amp; Google Sheets Backend</td><td headers="reading">Ch. 7 (Forms)</td></tr>
+        <tr><td headers="week">10</td><td headers="topic">Review and Exam #2</td><td headers="reading"></td></tr>
+        <tr><td headers="week">11</td><td headers="topic">JavaScript Basics: Variables and Data, Expressions and Operators, Functions, Conditional Statements</td><td headers="reading">Materials provided on Canvas</td></tr>
+        <tr><td headers="week">12</td><td headers="topic">JavaScript Continued: Objects, Properties, Methods and Event Handlers</td><td headers="reading">Materials provided on Canvas</td></tr>
+        <tr><td headers="week">13</td><td headers="topic">Audio/Video Components, Intro to Web Hosting</td><td headers="reading">Ch. 8&ndash;9 (Extra Markup; Video &amp; Audio), Ch. 19 (Practical Information)</td></tr>
+        <tr><td headers="week">14</td><td headers="topic">Student Website Project Presentations</td><td headers="reading"></td></tr>
+        <tr><td headers="week">15</td><td headers="topic">Final Exam</td><td headers="reading"></td></tr>
+      </tbody>
+    </table>
+    </div>
+
+    <p>The projects presented in week 14 are collected on the <a href="students.html">Student Work</a> page.</p>
+  </main>
+
+  <footer id="contentinfo">
+    &copy; CTEC 471 &middot; Course page maintained by the instructor
+    <br> <time datetime="2026-12-08">Last Modified 2026-12-08</time>
+  </footer>
+
+</body>
+</html>

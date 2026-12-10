@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- CTEC 471 course site - Student Work.
+     This file holds NO student names. The cards are drawn by
+     scripts/gallery.js from the list in scripts/students.js.
+     To add a student, edit scripts/students.js only. -->
+<head>
+  <title>Student Work - CTEC 471</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="stylesheets/site.css">
+  <link rel="icon" href="IMG/471.ico" type="image/x-icon">
+</head>
+<body>
+
+  <header class="siteHeader">
+    <a class="brand" href="index.html"><img src="IMG/471.png" width="32" height="32" alt="">CTEC 471</a>
+    <nav id="navigation">
+      <a href="index.html">Home</a>
+      <a href="schedule.html">Schedule</a>
+      <a href="students.html" class="current">Student Work</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1 id="banner">Student Work</h1>
+    <p class="term">Fall 2026 &middot; course projects</p>
+
+    <p>
+      Each card is one student's course project: who built it, what it is, what they learned,
+      and what they used to build it. The button opens the site itself.
+    </p>
+
+    <!-- gallery.js writes "12 projects" here -->
+    <p class="count"></p>
+
+    <!-- gallery.js shows this box while the list holds only example cards -->
+    <p class="notice exampleNotice" hidden>
+      These are example cards. Real projects appear here as students add them.
+    </p>
+
+    <!-- gallery.js fills this div: one article per student -->
+    <div class="gallery"></div>
+
+    <noscript>
+      <p class="notice">This page uses JavaScript to draw the cards. Turn JavaScript on to see the projects.</p>
+    </noscript>
+
+    <section id="add">
+      <h2>Add your page</h2>
+      <ol>
+        <li>
+          Put your project online. Either publish it yourself, as shown in class, and keep the address,
+          or hand in your project folder and it will be placed inside this site.
+        </li>
+        <li>Fill in the six lines below. Write your name the way you want it to appear in public.</li>
+        <li>Send the filled-in block to the instructor. Your card appears after it is added to the list.</li>
+      </ol>
+<pre><code>{
+  name: "Your Name",
+  project: "The title of your site",
+  description: "One or two sentences: what is the site, and who is it for?",
+  learned: "One or two sentences: what did you learn by building it?",
+  used: ["HTML5 sections", "CSS grid", "Form", "JavaScript"],
+  url: "https://yourname.github.io"
+},</code></pre>
+      <p>
+        Everything on this page is public. Leave out anything you would not put on a poster in the hallway.
+      </p>
+    </section>
+  </main>
+
+  <footer id="contentinfo">
+    &copy; CTEC 471 &middot; Course page maintained by the instructor
+    <br> <time datetime="2026-12-08">Last Modified 2026-12-08</time>
+  </footer>
+
+  <!-- Two scripts, in this order: the list first, then the code that reads it.
+       They share one page, so no name is declared in both files. -->
+  <script src="scripts/students.js"></script>
+  <script src="scripts/gallery.js"></script>
+</body>
+</html>
