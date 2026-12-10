@@ -1,0 +1,338 @@
+/* ================================================================
+   CTEC 471 course site - stylesheets/site.css
+   One stylesheet for all three pages. Everything here was taught in
+   the course: type and color (Week 3), the box model and margins
+   (Week 7), tables and grid (Week 8), print layout (Week 6).
+   ================================================================ */
+
+html, body {
+  background-color: white;
+  color: rgb(34, 34, 34);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 12pt;
+  line-height: 1.55;
+  margin: 0;
+}
+
+/* ---------- the bar at the top of every page ---------- */
+.siteHeader {
+  background-color: rgb(31, 56, 100);
+  color: white;
+  padding: 10px 20px;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  grid-template-areas: "brand menu";
+  align-items: center;
+}
+
+.brand {
+  grid-area: brand;
+  color: white;
+  font-size: 15pt;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.brand img {
+  vertical-align: middle;
+  margin-right: 8px;
+  padding: 3px;
+  background-color: white;
+  border-radius: 6px;
+}
+
+.siteHeader nav {
+  grid-area: menu;
+  text-align: right;
+}
+
+.siteHeader nav a {
+  color: white;
+  text-decoration: none;
+  padding: 6px 10px;
+  margin-left: 4px;
+  border-bottom: 3px solid transparent;
+}
+
+.siteHeader nav a:hover, .siteHeader nav a:focus {
+  border-bottom: 3px solid white;
+}
+
+/* the page we are on */
+.siteHeader nav a.current {
+  border-bottom: 3px solid rgb(232, 184, 48);
+}
+
+/* ---------- the column of content ---------- */
+main {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 10px 20px 30px 20px;
+}
+
+h1 {
+  font-size: 24pt;
+  color: rgb(31, 56, 100);
+  margin-bottom: 0;
+}
+
+.term {
+  font-size: 13pt;
+  color: rgb(90, 90, 90);
+  margin-top: 4px;
+}
+
+h2 {
+  font-size: 16pt;
+  color: rgb(31, 56, 100);
+  border-bottom: 1px solid lightgrey;
+  padding-bottom: 4px;
+  margin-top: 34px;
+}
+
+h3 {
+  font-size: 12pt;
+  margin-bottom: 4px;
+}
+
+main a:link, main a:visited {
+  color: rgb(31, 56, 100);
+}
+
+main a:hover, main a:focus {
+  color: rgb(140, 100, 0);
+}
+
+/* definition lists on the home page: the term in bold, the details under it */
+dt {
+  font-weight: bold;
+  margin-top: 12px;
+}
+
+dd {
+  margin-left: 0;
+}
+
+/* ---------- tables (grading, schedule) ---------- */
+table {
+  border-collapse: collapse;
+  width: 100%;
+  margin-top: 8px;
+}
+
+caption {
+  text-align: left;
+  font-style: italic;
+  color: rgb(90, 90, 90);
+  padding-bottom: 6px;
+}
+
+th, td {
+  border: 1px solid lightgrey;
+  padding: 7px 10px;
+  text-align: left;
+  vertical-align: top;
+}
+
+th {
+  background-color: rgb(240, 242, 247);
+}
+
+.narrowTable {
+  width: auto;
+}
+
+.weekColumn {
+  width: 60px;
+}
+
+/* a wide table scrolls inside its own box on a phone, not the whole page */
+.tableBox {
+  overflow-x: auto;
+}
+
+/* ---------- Student Work: the gallery of cards ---------- */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.studentCard {
+  border: 1px solid rgb(200, 205, 215);
+  border-radius: 8px;
+  padding: 16px;
+  background: linear-gradient(0deg, rgb(244, 246, 250) 0%, rgb(255, 255, 255) 100%);
+}
+
+.studentCard:hover {
+  border: 1px solid rgb(31, 56, 100);
+  box-shadow: 2px 2px 4px lightgrey;
+}
+
+/* the round badge with the student's initials */
+.initials {
+  float: left;
+  width: 46px;
+  height: 46px;
+  line-height: 46px;
+  margin-right: 12px;
+  border-radius: 50%;
+  background-color: rgb(31, 56, 100);
+  color: white;
+  font-weight: bold;
+  text-align: center;
+}
+
+.studentCard h2 {
+  font-size: 14pt;
+  border-bottom: none;
+  margin: 0;
+  padding: 0;
+}
+
+.studentCard .project {
+  color: rgb(90, 90, 90);
+  margin: 0 0 12px 0;
+}
+
+.studentCard h3 {
+  clear: both;
+  font-size: 9pt;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: rgb(90, 90, 90);
+  margin: 12px 0 2px 0;
+}
+
+.studentCard p {
+  margin: 0;
+}
+
+/* "built with": a list drawn as a row of small labels */
+.usedList {
+  list-style-type: none;
+  padding: 0;
+  margin: 4px 0 0 0;
+}
+
+.usedList li {
+  display: inline-block;
+  border: 1px solid rgb(31, 56, 100);
+  border-radius: 12px;
+  padding: 1px 9px;
+  margin: 0 4px 5px 0;
+  font-size: 10pt;
+}
+
+.studentCard a.openLink:link, .studentCard a.openLink:visited {
+  display: inline-block;
+  margin-top: 14px;
+  padding: 6px 14px;
+  border-radius: 6px;
+  background-color: rgb(31, 56, 100);
+  color: white;
+  text-decoration: none;
+}
+
+.studentCard a.openLink:hover, .studentCard a.openLink:focus {
+  background-color: rgb(140, 100, 0);
+  color: white;
+}
+
+.noLink {
+  display: inline-block;
+  margin-top: 14px;
+  color: rgb(90, 90, 90);
+  font-style: italic;
+}
+
+.exampleLabel {
+  float: right;
+  font-size: 8pt;
+  letter-spacing: 1px;
+  border: 1px solid rgb(140, 100, 0);
+  color: rgb(140, 100, 0);
+  border-radius: 4px;
+  padding: 0 5px;
+}
+
+.notice {
+  background-color: rgb(255, 248, 225);
+  border: 1px solid rgb(232, 184, 48);
+  border-radius: 8px;
+  padding: 10px 14px;
+}
+
+pre {
+  background-color: rgb(244, 246, 250);
+  border: 1px solid lightgrey;
+  border-radius: 8px;
+  padding: 12px;
+  overflow-x: auto;
+  font-size: 10pt;
+  line-height: 1.45;
+}
+
+code {
+  font-family: "Courier New", Courier, monospace;
+  font-size: 11pt;
+}
+
+pre code {
+  font-size: 10pt;
+}
+
+/* ---------- footer ---------- */
+footer {
+  border-top: 1px solid lightgrey;
+  color: rgb(90, 90, 90);
+  font-size: 10pt;
+  text-align: center;
+  padding: 14px 20px 24px 20px;
+}
+
+footer a:link, footer a:visited {
+  color: rgb(31, 56, 100);
+}
+
+/* ---------- on a narrow screen the menu drops under the course name ---------- */
+@media screen and (max-width: 560px) {
+  .siteHeader {
+    grid-template-columns: 1fr;
+    grid-template-areas: "brand" "menu";
+  }
+
+  .siteHeader nav {
+    text-align: left;
+    margin-top: 8px;
+  }
+
+  .siteHeader nav a {
+    margin-left: 0;
+    margin-right: 4px;
+    padding-left: 0;
+  }
+
+  h1 {
+    font-size: 20pt;
+  }
+}
+
+/* ---------- print layout (Week 6): no menu, no card buttons ---------- */
+@media print {
+  .siteHeader nav, .openLink, .noLink {
+    display: none;
+  }
+
+  .siteHeader {
+    background-color: white;
+    color: black;
+    border-bottom: 1px solid black;
+  }
+
+  .brand {
+    color: black;
+  }
+}
