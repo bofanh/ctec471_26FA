@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nicolas Tribaldos | Resume</title>
+    <link rel="icon" href="../IMG/cameraicon.png" type="image/x-icon">
+    <link rel="stylesheet" href="resume.css">
+</head>
+<body>
+<header id="banner">
+    <img id="photo" class="profile-photo" src="../IMG/myheadshot.jpg"
+         height="190" alt="Headshot of Nicolas Tribaldos">
+    <h1>Nicolas Tribaldos</h1>
+    <p class="tagline">Electrical and Computer Engineering Technology Student</p>
+    <p class="intro">
+        A creative and technically minded student with experience in photography,
+        videography, customer service, computer building, and collaborative projects.
+    </p>
+    <p class="clear-float">
+        <a href="mailto:nicolasjrtribaldos@gmail.com">Email me</a>
+        |
+        <a href="https://nicksflicks.mypixieset.com/">Business Website</a>
+        |
+        <a href="https://www.instagram.com/nicks_flicks34/">Instagram</a>
+        |
+        <a href="https://nicksflicks.pixieset.com/booking/">Book Me</a>
+    </p>
+
+</header>
+<nav>
+    <a href="#banner">Home</a>
+    <a href="#education">Education</a>
+    <a href="#experience">Experience</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+</nav>
+<div class="resume-layout">
+    <main class="main-content">
+        <section class="forwardCard" id="education">
+            <h2>Education</h2>
+
+            <h3>New York Institute of Technology — Old Westbury, NY</h3>
+            <p>
+                Electrical and Computer Engineering Technology Undergraduate<br>
+                <time datetime="2023">2023</time> – Present<br>
+                Expected graduation: <time datetime="2028">2028</time>
+            </p>
+
+            <h3>Thomas Edison Career and Technical High School — Jamaica, NY</h3>
+            <p>
+                IT Networking / Cyber-Security studies<br>
+                <time datetime="2019">2019</time> – <time datetime="2023">2023</time>
+            </p>
+
+            <h3>Education and Certification Summary</h3>
+            <table>
+                <caption>Education and technical background</caption>
+                <thead>
+                <tr>
+                    <th id="school-heading" scope="col">School</th>
+                    <th id="program-heading" scope="col">Program / Credential</th>
+                    <th id="dates-heading" scope="col">Dates</th>
+                </tr>
+                </thead>
+                <tbody>
+                <tr>
+                    <td headers="school-heading">New York Institute of Technology</td>
+                    <td headers="program-heading">- Electrical and Computer Engineering Technology</td>
+                    <td headers="dates-heading">2023–2027 (expected)</td>
+                </tr>
+                <tr>
+                    <td headers="school-heading">Thomas Edison Career and Technical High School</td>
+                    <td headers="program-heading">- IT Networking / Cyber-Security (CompTIA Certified in Cyber-Security) <br> - US Senators Office Photography Excellence Award</td>
+                    <td headers="dates-heading">2019–2023</td>
+                </tr>
+                </tbody>
+            </table>
+        </section>
+        <section class="forwardCard" id="experience">
+            <h2>Experience</h2>
+
+            <article>
+                <h3>Photography and Media — New York Institute of Technology</h3>
+                <p><time datetime="2023-10">October 2024</time> – <time datetime="present">Present</time></p>
+                <ul>
+                    <li>Photographs for NYIT, including school ceremonies, club events, and Students/Staff Headshots.</li>
+                    <li>Travels between Campuses for Assignments</li>
+                    <li>Delivers photos to the head of social media for NYIT advertisement and promotion.</li>
+                </ul>
+            </article>
+
+            <article>
+                <h3>Student worker at Office of student life — New York Institute of Technology</h3>
+                <p><time datetime="January 2026">January 2026</time> - <time datetime="present">Present</time></p>
+                <ul>
+                    <li>Helping out with Club and School events</li>
+                    <li>Taking photos at club events for Social Media</li>
+                </ul>
+            </article>
+
+            <article>
+                <h3>Don Peppe Restaurant — South Ozone Park, NY</h3>
+                <p><time datetime="2024-06">June 2024</time> – <time datetime="2025-08">August 2025</time></p>
+                <ul>
+                    <li>Provided customer service and hosted customers.</li>
+                    <li>Arranged tables and served food to customers.</li>
+                    <li>Organized restaurant supplies and materials.</li>
+                </ul>
+            </article>
+
+            <article>
+                <h3>Photography and Videography — Thomas Edison High School</h3>
+                <p><time datetime="2021-10">October 2021</time> – <time datetime="2023-06">June 2023</time></p>
+                <ul>
+                    <li>Photographed and recorded school sports and general school activities.</li>
+                    <li>Completed more than 1,000 hours of community service.</li>
+                    <li>Provided photo and video coverage for ceremonies, shows, events, special occasions, and sports games for multiple high schools.</li>
+                </ul>
+            </article>
+        </section>
+        <section class="forwardCard" id="contact">
+            <h2>Contact / Hire Me</h2>
+            <form action="#" method="get">
+                <fieldset>
+                    <legend>Contact Information</legend>
+
+                    <label for="visitor-name">Your name:</label>
+                    <input type="text" id="visitor-name" name="visitor-name"
+                           placeholder="Enter your name" required tabindex="1">
+
+                    <label for="visitor-email">Your email:</label>
+                    <input type="email" id="visitor-email" name="visitor-email"
+                           placeholder="name@example.com" required tabindex="2">
+
+                    <label for="visitor-phone">Your phone #:</label>
+                    <input type="tel" id="visitor-phone" name="visitor-phone"
+                           placeholder="123-456-7890" required tabindex="3">
+
+                    <label for="contact-reason">Reason for contacting me:</label>
+                    <select id="contact-reason" name="contact-reason" tabindex="4">
+                        <option value="job">Job opportunity</option>
+                        <option value="photography">Photography / videography</option>
+                        <option value="other">Other</option>
+                    </select>
+
+                    <p class="form-question">Preferred response method:</p>
+                    <div class="radio-option">
+                        <input type="radio" id="reply-email" name="reply-method"
+                               value="email" checked tabindex="5">
+                        <label for="reply-email">Email</label>
+                    </div>
+                    <div class="radio-option">
+                        <input type="radio" id="reply-phone" name="reply-method"
+                               value="phone" tabindex="6">
+                        <label for="reply-phone">Phone</label>
+                    </div>
+
+                    <label for="visitor-message">Message:</label>
+                    <textarea id="visitor-message" name="visitor-message" rows="5"
+                              placeholder="Write your message here..." required
+                              tabindex="7"></textarea>
+
+                    <div class="buttonBox">
+                        <input type="submit" value="Submit" tabindex="7">
+                        <input type="reset" value="Reset" tabindex="8">
+                    </div>
+                </fieldset>
+            </form>
+        </section>
+    </main>
+
+    <aside class="sidebar">
+
+        <section class="forwardCard portfolio-qr" id="portfolio-qr">
+            <h2>My photography portfolio:</h2>
+            <a href="https://nicksflicks.mypixieset.com/portfolio-copy/" target="_blank" rel="noopener noreferrer">
+                <img src="portfolio-qr.png" alt="QR code linking to my photography portfolio">
+            </a>
+            <p>Scan or click the QR code to view my work.</p>
+        </section>
+
+        <section class="forwardCard" id="skills">
+            <h2>Skills</h2>
+            <ul class="skill-list">
+                <li>Computer-literate</li>
+                <li>Camera savvy</li>
+                <li>knowledgeable in Tech</li>
+                <li>Customer service</li>
+                <li>Creative</li>
+                <li>Critical thinking</li>
+                <li>Teamwork and independent work</li>
+            </ul>
+        </section>
+
+        <section class="forwardCard">
+            <h2>Highlights</h2>
+            <ul>
+                <li>E-Board Member of the Photo-Gallery Club at NYIT</li>
+                <li>Student worker at The Office of Student Life at NYIT</li>
+                <li>Over 5 years of experience in Photography, Videography, Editing, and Media</li>
+            </ul>
+        </section>
+
+        <section class="forwardCard">
+            <h2>Contact Details</h2>
+            <p>
+                <a href="mailto:nicolasjrtribaldos@gmail.com">nicolasjrtribaldos@gmail.com</a>
+            </p>
+        </section>
+
+    </aside>
+</div>
+
+<p class="back-to-top"><a href="#banner">Jump to Top of Page</a></p>
+
+<footer>
+    <p>&copy; 2026 Nicolas Tribaldos</p>
+    <p><a href="mailto:nicolasjrtribaldos@gmail.com">Contact: nicolasjrtribaldos@gmail.com</a></p>
+    <p>Last modified: <time datetime="2026-11-12">November 12, 2026</time></p>
+</footer>
+</body>
+</html>
