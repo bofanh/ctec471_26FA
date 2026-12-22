@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <title>Experience</title>
+</head>
+
+<body>
+
+<button class="theme-btn" onclick="toggleMode()">
+    🌙 Dark Mode
+</button>
+
+<header>
+    <h1>Jennah Musallam</h1>
+    <p class="subtitle">
+        Electrical & Computer Engineering Student
+    </p>
+    <div class="contact-info">
+        <p>📍 Staten Island, NY</p>
+        <p>
+            ✉️
+            <a href="mailto:jennahmusallam0@gmail.com">
+                jennahmusallam0@gmail.com
+            </a>
+        </p>
+        <p>
+            💼
+            <a
+                    href="https://www.linkedin.com/in/jennah-musallam-a44267292/"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                LinkedIn
+            </a>
+        </p>
+    </div>
+    <nav class="header-nav">
+        <a href="index.html">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="experience.html" class="active">
+            Experience</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="section">
+    <h2>Professional Experience</h2>
+    <p class="experience-intro">
+        My professional background spans hospitality,
+        customer service, retail, childcare, and warehouse
+        operations. These experiences have strengthened my
+        communication, teamwork, leadership, adaptability,
+        and problem-solving skills while preparing me for
+        a future career in engineering.
+    </p>
+    <br>
+    <div class="timeline">
+        <div class="timeline-item">
+            <h3>Hilton Garden Inn</h3>
+            <p><strong>Banquet Server</strong></p>
+            <p>Apr 2025 - Present</p>
+            <ul>
+                <li>Provide professional service during weddings, corporate events, and special functions.</li>
+                <li>Coordinate with kitchen and banquet teams to ensure successful event execution.</li>
+                <li>Maintain guest satisfaction through excellent communication and organization.</li>
+            </ul>
+        </div>
+
+        <div class="timeline-item">
+            <h3>Edible Arrangements</h3>
+            <p><strong>Kitchen Associate & Delivery Specialist</strong></p>
+            <p>Nov 2024 - Present</p>
+            <ul>
+                <li>Prepare fruit arrangements while maintaining quality and presentation standards.</li>
+                <li>Manage local deliveries and customer interactions.</li>
+                <li>Balance preparation, packaging, and delivery responsibilities in a fast-paced environment.</li>
+            </ul>
+        </div>
+
+        <div class="timeline-item">
+            <h3>Amazon Warehouse</h3>
+            <p><strong>Packager</strong></p>
+            <p>Aug 2023 - Sep 2023</p>
+            <ul>
+                <li>Packaged and sorted customer orders accurately and efficiently.</li>
+                <li>Worked in a high-volume warehouse setting while meeting productivity goals.</li>
+                <li>Maintained organization and workplace safety standards.</li>
+            </ul>
+        </div>
+
+        <div class="timeline-item">
+            <h3>Party City</h3>
+            <p><strong>Sales Associate</strong></p>
+            <p>Jun 2023 - Aug 2023</p>
+            <ul>
+                <li>Assisted customers with product selection and event planning needs.</li>
+                <li>Created balloon arrangements and customized party displays.</li>
+                <li>Operated cash registers and maintained store presentation.</li>
+            </ul>
+        </div>
+
+        <div class="timeline-item">
+            <h3>JCC Summer Camp</h3>
+            <p><strong>Camp Counselor</strong></p>
+            <p>Jun 2022 - Aug 2022</p>
+            <ul>
+                <li>Supervised groups of approximately 20 children during daily activities.</li>
+                <li>Organized games, sports, and educational activities.</li>
+                <li>Promoted teamwork, communication, and a safe environment.</li>
+            </ul>
+        </div>
+
+    </div>
+</section>
+
+<script>
+    function toggleMode() {
+        document.body.classList.toggle("dark");
+        if(document.body.classList.contains("dark")){
+            localStorage.setItem("theme","dark");
+        }
+        else{
+            localStorage.setItem("theme","light");
+        }
+    }
+    /* Apply saved theme when page loads */
+    document.addEventListener("DOMContentLoaded", () => {
+        const savedTheme = localStorage.getItem("theme");
+        if(savedTheme === "dark"){
+            document.body.classList.add("dark");
+        }
+    });
+</script>
+</body>
+</html>

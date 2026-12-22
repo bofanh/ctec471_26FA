@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <title>Jennah Musallam Portfolio</title>
+</head>
+
+<body>
+
+<button class="theme-btn" onclick="toggleMode()">
+    🌙 Dark Mode
+</button>
+
+<header>
+    <h1>Jennah Musallam</h1>
+    <p class="subtitle">
+        Electrical & Computer Engineering Student
+    </p>
+    <div class="contact-info">
+        <p>📍 Staten Island, NY</p>
+        <p>
+            ✉️
+            <a href="mailto:jennahmusallam0@gmail.com">
+                jennahmusallam0@gmail.com
+            </a>
+        </p>
+        <p>
+            💼
+            <a
+                    href="https://www.linkedin.com/in/jennah-musallam-a44267292/"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                LinkedIn
+            </a>
+        </p>
+    </div>
+    <nav class="header-nav">
+        <a href="index.html" class="active">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="experience.html">Experience</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="section">
+    <h2>About Me</h2>
+    <p>
+        I am currently pursuing a degree in Electrical and Computer Engineering at New York Institute of Technology.
+        My background includes experience in hospitality, customer service, warehouse operations, and childcare, which has strengthened my leadership, communication, and problem-solving abilities.
+        Alongside my studies, I enjoy working on technical projects involving programming, digital logic design, VHDL, and MATLAB as I continue developing my engineering skills for future internship and career opportunities.
+    </p>
+</section>
+
+<section class="section">
+    <h2>Quick Facts</h2>
+    <div class="stats">
+        <div class="stat-box">
+            <h3>5+</h3>
+            <p>Work Experiences</p>
+        </div>
+
+        <div class="stat-box">
+            <h3>4</h3>
+            <p>Programming Languages</p>
+        </div>
+
+        <div class="stat-box">
+            <h3>2027</h3>
+            <p>Expected Graduation</p>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <h2>Technical Skills</h2>
+    <div class="skills-grid">
+        <div class="skill-card">Python</div>
+        <div class="skill-card">C++</div>
+        <div class="skill-card">Java</div>
+        <div class="skill-card">JavaScript</div>
+        <div class="skill-card">Problem Solving</div>
+        <div class="skill-card">Teamwork</div>
+        <div class="skill-card">English</div>
+        <div class="skill-card">Arabic</div>
+    </div>
+</section>
+
+<section class="section">
+    <h2>Engineering Tools</h2>
+    <div class="skills-grid">
+        <div class="skill-card">📊 MATLAB</div>
+        <div class="skill-card">🧮 Quartus Prime</div>
+        <div class="skill-card">🔬 ModelSim</div>
+        <div class="skill-card">⚙️ VHDL</div>
+        <div class="skill-card">💻 Visual Studio Code</div>
+        <div class="skill-card">🌐 WebStorm</div>
+        <div class="skill-card">🔧 Git</div>
+        <div class="skill-card">🖥️ Windows/Linux</div>
+    </div>
+</section>
+
+<section class="section">
+    <h2>Education</h2>
+    <table>
+        <tr>
+            <th>School</th>
+            <th>Major</th>
+            <th>Graduation</th>
+        </tr>
+        <tr>
+            <td>New York Institute of Technology</td>
+            <td>Electrical & Computer Engineering</td>
+            <td>May 2027</td>
+        </tr>
+    </table>
+</section>
+
+<section class="section">
+    <h2>Relevant Coursework</h2>
+    <table>
+        <tr>
+            <th>Course</th>
+            <th>Status</th>
+        </tr>
+        <tr>
+            <td>Digital Logic Design</td>
+            <td>✅ Completed</td>
+        </tr>
+        <tr>
+            <td>Programming I</td>
+            <td>✅ Completed</td>
+        </tr>
+        <tr>
+            <td>Programming II</td>
+            <td>✅ Completed</td>
+        </tr>
+        <tr>
+            <td>Embedded Systems</td>
+            <td>🔄 In Progress</td>
+        </tr>
+    </table>
+</section>
+
+<script>
+    function toggleMode() {
+        document.body.classList.toggle("dark");
+        if(document.body.classList.contains("dark")){
+            localStorage.setItem("theme","dark");
+        }
+        else{
+            localStorage.setItem("theme","light");
+        }
+    }
+    /* Apply saved theme when page loads */
+    document.addEventListener("DOMContentLoaded", () => {
+        const savedTheme = localStorage.getItem("theme");
+        if(savedTheme === "dark"){
+            document.body.classList.add("dark");
+        }
+    });
+</script>
+</body>
+</html>
