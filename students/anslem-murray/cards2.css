@@ -1,0 +1,683 @@
+/*link styling*/
+html {
+
+}
+
+body {
+    background-color: white;
+    font-family: Georgia, Helvetica, sans-serif ;
+    color: black;
+}
+
+nav {
+    display: block;
+    background: radial-gradient(circle, rgba(238, 238, 238, 1) 0%, rgba(255, 255, 255, 1) 100%);
+    color: rgb(240, 240, 240);
+    font-size: 16px;
+    font-family: OpenSans, Helvetica, sans-serif;
+    padding: 14px 16px;
+    border: 1px solid black;
+    border-radius: 8px;
+}
+
+nav a {
+    text-decoration: none;
+    background: linear-gradient(0deg, rgba(238, 238, 238, 1) 0%, rgba(255, 255, 255, 1) 100%);
+    display: block;
+    color: black;
+    /*background-color: rgb(238, 238, 238);*/
+    padding: 7px 8px;
+    text-shadow: 2px 2px 2px grey;
+    text-align: left;
+}
+
+nav a:hover {
+    /*background-color: rgb(248, 248, 248);*/
+    background: linear-gradient(0deg, rgba(238, 238, 238, 0.8) 0%, rgba(255, 255, 255, 0.8) 100%);
+}
+
+h1 {
+    /*background-image: url("../IMG/Screenshot 2026-10-06 111409.png");*/
+    background-size: 90px 100px;
+    background-repeat: no-repeat;
+    background-color: transparent;
+    color: rgb(0, 0, 0);
+    font-size: 20pt;
+    font-weight: bold;
+    font-family: Georgia, Helvetica, sans-serif;
+    text-shadow: 2px 2px 2px grey;
+    text-align: center;
+    padding: 7px 8px;
+
+}
+
+h2 {
+    background-color: transparent;
+    color: blue;
+    font-size: 17pt;
+    font-family: Georgia, Helvetica, sans-serif;
+    text-shadow: 2px 2px 2px grey;
+    text-align: left;
+    padding: 7px 8px;
+    border-bottom: 1px solid lightgray;
+}
+
+h3 {
+    background-color: transparent;
+    color: royalblue;
+    font-size: 14pt;
+    font-family: OpenSans, Helvetica, sans-serif;
+    text-align: left;
+}
+
+h4 {
+    background-color: transparent;
+    color: white;
+    font-size: 17pt;
+    font-family: Georgia, Helvetica, sans-serif;
+    text-shadow: 2px 2px 2px grey;
+    text-align: left;
+    padding: 7px 8px;
+    border-bottom: 1px solid lightgray;
+}
+.subtitle {
+
+    color: blue;
+    font-size: 18px;
+    font-family: Georgia, Helvetica, sans-serif;
+    text-align: left;
+    padding: 7px 8px;
+    text-shadow: 2px 2px 2px grey;
+}
+
+.forwardCard {
+    /*background-color: rgb(238, 238, 238);*/
+    background: linear-gradient(0deg, rgba(238, 238, 238, 1) 0%, rgba(255, 255, 255, 1) 100%);
+    color: black;
+    font-size: 12px;
+    font-family: OpenSans, Arial, Helvetica, sans-serif;
+    text-align: left;
+    padding: 7px 8px;
+    border: 1px solid black;
+    border-radius: 8px;
+}
+
+.forwardCard:hover {
+    background: linear-gradient(0deg, rgba(248, 248, 248) 0%, rgba(255, 255, 255) 100%);
+    color: black;
+    font-size: 12px;
+    font-family: OpenSans, Arial, Helvetica, sans-serif;
+    text-align: left;
+    padding: 7px 8px;
+    border: 1px solid lightgray;
+    box-shadow: 2px 2px 2px grey;
+    border-radius: 8px;
+    opacity: 80%;
+}
+
+
+/* Footer */
+
+footer {
+    max-width: 1200px;
+    margin: 20px auto 0;
+    padding: 15px;
+    background-color: darkblue;
+    color: white;
+    font-size: 10pt;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+footer a:link,
+footer a:visited {
+    color: white;
+}
+
+footer a:hover {
+    color: lightblue;
+}
+
+
+
+/* Custom font family */
+
+@font-face {
+    font-family: OpenSans;
+    src: url("../Fonts/OpenSans-Regular.ttf");
+    font-style: normal;
+    font-weight: normal;
+}
+
+@font-face {
+    font-family: OpenSans;
+    src: url("../Fonts/OpenSans-Italic.ttf");
+    font-style: italic;
+    font-weight: normal;
+}
+
+@font-face {
+    font-family: OpenSans;
+    src: url("../Fonts/OpenSans-Bold.ttf");
+    font-style: normal;
+    font-weight: bold;
+}
+
+.emphasisText {
+    font-family: OpenSans, Arial, sans-serif;
+    color: maroon;
+    font-style: italic;
+}
+
+/* General page layout */
+
+html, body {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #002d72;
+    color: #222222;
+    font-family: OpenSans, Arial, Helvetica, sans-serif;
+    font-size: 11pt;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+.resumeGrid {
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+
+    grid-template-areas:
+        "banner banner"
+        "navigation navigation"
+        "sidebar main"
+        "contact contact";
+
+    gap: 15px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+#banner {
+    grid-area: banner;
+}
+
+nav {
+    grid-area: navigation;
+}
+
+.sidebar {
+    grid-area: sidebar;
+}
+
+.mainContent {
+    grid-area: main;
+    min-width: 0;
+}
+
+#contact {
+    grid-area: contact;
+}
+
+header, aside, main, #contact {
+    background-color: white;
+    padding: 20px;
+    border: 1px solid lightgray;
+    border-radius: 8px;
+}
+
+
+/* Header styling */
+
+#banner {
+    background: linear-gradient(
+            90deg, #e5edf7, white
+    );
+}
+
+.titleImage {
+    float: left;
+    margin-right: 20px;
+    margin-bottom: 10px;
+    border: 2px solid lightgray;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+#banner::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+h1 {
+    text-align: left;
+    font-size: 24pt;
+    color: #002d72;
+    text-shadow: none;
+    margin: 0;
+    padding: 0;
+}
+
+h2 {
+    color: #002d72;
+    font-size: 17pt;
+    text-shadow: none;
+    border-bottom: 1px solid lightgray;
+}
+
+h3 {
+    color: royalblue;
+    font-size: 13pt;
+}
+
+.subtitle {
+    color: #4169e1;
+    text-shadow: none;
+    padding: 0;
+}
+
+
+/* Personal contact information */
+
+.contactInfo {
+    font-style: normal;
+    font-size: 10pt;
+    margin-top: 10px;
+    color: #333333;
+}
+
+.contactInfo span {
+    display: inline-block;
+    margin-right: 12px;
+}
+
+.contactInfo a {
+    text-decoration: none;
+    color: #002d72;
+}
+
+.contactInfo a:hover {
+    color: royalblue;
+    text-decoration: underline;
+
+/* Navigation bar */
+nav {
+   background: linear-gradient(
+            90deg, #002d72, #4169e1
+    );
+    text-align: center;
+    padding: 12px;
+    border-radius: 8px;
+}
+
+nav a {
+    display: inline-block;
+    background: transparent;
+    padding: 8px 12px;
+    text-decoration: none;
+    text-shadow: none;
+}
+
+/* LVHA link states */
+
+a:link {
+    color: royalblue;
+}
+
+a:visited {
+    color: #663399;
+    }
+
+a:hover {
+    color: #002d72;
+    text-decoration: underline;
+}
+
+a:focus {
+    outline: 2px solid royalblue;
+    outline-offset: 3px;
+}
+
+a:active {
+    color: darkred;
+}
+
+nav a:link,
+nav a:visited {
+    color: white;
+}
+
+    nav a:hover,
+    nav a:focus {
+        background-color: rgba(255, 255, 255, 0.2);
+        color: white;
+        border-radius: 5px;
+    }
+
+    nav a:active {
+        color: lightblue;
+    }
+
+
+    /* Experience and education cards */
+
+    .forwardCard {
+        background: linear-gradient(
+            0deg, #eeeeee, #ffffff
+    );
+
+        font-family: OpenSans, Arial, sans-serif;
+        font-size: 11pt;
+
+        padding: 15px;
+        margin: 12px 0;
+
+        border: 1px solid lightgray;
+        border-radius: 8px;
+        box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+    }
+
+    .forwardCard:hover {
+        background: linear-gradient(
+                0deg, #f0f5ff, #ffffff
+        );
+
+        padding: 15px;
+        font-family: OpenSans, Arial, sans-serif;
+        font-size: 11pt;
+        border: 1px solid lightgray;
+        box-shadow: 2px 3px 6px rgba(0, 0, 0, 0.2);
+        opacity: 1;
+    }
+
+    .forwardCard h3 {
+        margin-top: 0;
+    }
+
+    blockquote {
+        margin: 15px 0;
+        padding: 15px;
+        border-left: 4px solid royalblue;
+        background-color: #f0f4fa;
+        font-style: italic;
+    }
+
+
+    /* Skills and interests */
+
+    .skillsList {
+        list-style-type: square;
+        padding-left: 25px;
+    }
+
+    .skillsList li {
+        margin-bottom: 8px;
+    }
+
+    .skillsList li:hover {
+        color: royalblue;
+    }
+
+
+    /* Contact form */
+
+    form {
+        max-width: 700px;
+        margin: auto;
+    }
+
+    fieldset {
+        border: 1px solid lightgray;
+        border-radius: 8px;
+        padding: 20px;
+    }
+
+    legend {
+        color: #002d72;
+        font-weight: bold;
+        padding: 0 10px;
+    }
+
+    label {
+        display: block;
+        font-weight: bold;
+        margin-top: 12px;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    select,
+    textarea {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 10px;
+        margin: 5px 0 10px;
+        border: 1px solid #999999;
+        border-radius: 5px;
+        font-family: OpenSans, Arial, sans-serif;
+        font-size: 11pt;
+    }
+
+    input:focus,
+    textarea:focus,
+    select:focus {
+        outline: 2px solid royalblue;
+    }
+
+    .buttonBox {
+        text-align: center;
+        margin-top: 15px;
+    }
+
+    input[type="submit"],
+    input[type="reset"] {
+        background-color: #1e3a5f;
+        color: white;
+        padding: 10px 20px;
+        border: 1px solid #1e3a5f;
+        border-radius: 5px;
+        margin: 5px;
+        cursor: pointer;
+    }
+
+    input[type="submit"]:hover,
+    input[type="reset"]:hover {
+        background-color: royalblue;
+    }
+
+
+    /* Technical skills table */
+
+    table {
+        width: 100%;
+        margin: 20px auto;
+        border-collapse: collapse;
+        font-size: 10pt;
+    }
+
+    caption {
+        font-weight: bold;
+        font-size: 12pt;
+        padding: 10px;
+    }
+
+    th, td {
+        border: 1px solid lightgray;
+        padding: 10px;
+        text-align: left;
+        overflow-wrap: anywhere;
+    }
+
+    th {
+        background-color: #002d72;
+        color: white;
+    }
+
+    td {
+        background-color: #f8f9fc;
+    }
+
+    tr:hover td {
+        background-color: #e8effa;
+    }
+
+
+    /* Mobile layout */
+
+    @media screen and (max-width: 700px) {
+
+        body {
+            padding: 10px;
+        }
+
+        .resumeGrid {
+            grid-template-columns: 1fr;
+
+            grid-template-areas:
+            "banner"
+            "navigation"
+            "main"
+            "sidebar"
+            "contact";
+        }
+
+        nav a {
+            display: block;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 20pt;
+        }
+
+        table {
+            font-size: 9pt;
+        }
+
+        th, td {
+            padding: 5px;
+        }
+    }
+
+
+    .fragmentAnchor {
+        all: inherit;
+        cursor: pointer;
+    }
+
+    .fragmentAnchor:focus {
+        outline: 2px solid royalblue;
+    }
+
+    figure {
+        margin: 15px 0;
+        text-align: center;
+    }
+
+    figure img {
+        max-width: 100%;
+        border-radius: 8px;
+    }
+
+    figcaption {
+        font-size: 10pt;
+        font-style: italic;
+        color: white;
+    }
+
+    .projectGallery {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 15px;
+    }
+
+    @media screen and (max-width: 700px) {
+        .projectGallery {
+            grid-template-columns: 1fr;
+        }
+    }
+}
+
+/* Horizontal navigation bar */
+
+nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 12px;
+}
+
+nav a {
+    display: inline-block;
+    padding: 10px 15px;
+    text-align: center;
+    text-decoration: black;
+    text-shadow: black;
+    border-radius: 5px;
+}
+
+nav a:hover {
+    background-color: slategray;
+}
+
+/* Technical competencies table */
+
+#technical table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px auto;
+    font-family: OpenSans, Arial, sans-serif;
+    font-size: 11pt;
+}
+
+#technical caption {
+    font-family: Georgia, serif;
+    font-size: 14pt;
+    font-weight: bold;
+    color: #002d72;
+    padding: 12px;
+}
+
+#technical th,
+#technical td {
+    border: 1px solid lightgray;
+    padding: 12px;
+    text-align: left;
+}
+
+#technical th {
+    background-color: #002d72;
+    color: white;
+}
+
+#technical td {
+    background-color: #f4f6f9;
+}
+
+#technical tr:hover td {
+    background-color: #e5edf7;
+}
+
+#technical td[colspan] {
+    text-align: center;
+    font-style: italic;
+    color: #555555;
+}
+
+/* College logo */
+
+.collegeLogo {
+    float: right;
+    width: 150px;
+    height: auto;
+    margin-left: 20px;
+    margin-bottom: 10px;
+}
+
