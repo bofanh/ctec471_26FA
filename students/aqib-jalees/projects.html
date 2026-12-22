@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aqib Jalees | Projects</title>
+    <link rel="stylesheet" href="resume.css">
+    <link rel="icon" href="IMG/favicon.ico" type="image/x-icon">
+</head>
+<body>
+
+
+<!--  NAME BLOCK  -->
+<header>
+    <img class="titleImage headshot" src="IMG/headshot.jpg" height="120" width="120" alt="Headshot of Aqib Jalees">
+    <h1 id="banner">Aqib Jalees &mdash; Projects</h1>
+    <p class="headline">Electrical &amp; Computer Engineering Technology Student &mdash; Systems Engineering Intern at Honeywell Aerospace</p>
+</header>
+
+
+<!--  NAVIGATION -->
+<nav id="navigation">
+    <b>
+        <a href="resume.html">Home</a> &nbsp;
+        <a href="projects.html">Projects</a> &nbsp;
+        <a href="labs.html">Lab Work</a> &nbsp;
+        <a href="internship.html">Internship</a> &nbsp;
+        <a href="leadership.html">Leadership</a> &nbsp;
+        <a href="contact.html">Contact</a>
+    </b>
+</nav>
+
+
+        <!-- Projects (each card jumps to the project below) -->
+        <section id="overview" class="forwardCard">
+            <h2>Project Overview</h2>
+            <p>Click a project to jump to its details further down this page.</p>
+
+            <div class="twoColumnWrapper">
+                <div class="leftColumn">
+                <a href="#turnstile" class="fragmentAnchor">
+                    <article class="forwardCard">
+                        <h3>AI Turnstile for Fare Evasion</h3>
+                        <p class="dateText">Faculty Research &#124; <time datetime="2026">2026</time> &ndash; Present</p>
+                        <p>A camera system for PATH train stations that checks if a person paid when they go through
+                            the turnstile.</p>
+                    </article>
+                </a>
+                </div>
+
+                <div class="rightColumn">
+                <a href="#mux" class="fragmentAnchor">
+                    <article class="forwardCard">
+                        <h3>4-Channel Analog MUX/DEMUX System</h3>
+                        <p class="dateText"><time datetime="2024-10">Oct 2024</time> &ndash; <time datetime="2024-12">Dec 2024</time></p>
+                        <p>Synchronized 4-channel analog signal routing with a 555 timer clock, 74193 counter, and
+                            sample-and-hold stages.</p>
+                    </article>
+                </a>
+                </div>
+            </div>
+
+            <div>
+            <a href="#doorlock" class="fragmentAnchor">
+                <article class="forwardCard">
+                    <h3>Smart Door Lock System with Arduino &amp; RFID</h3>
+                    <p class="dateText"><time datetime="2024-08">Aug 2024</time> &ndash; <time datetime="2024-10">Oct 2024</time></p>
+                    <p>Access-control system that reads RFID card UIDs over SPI, opens a servo lock for registered
+                        cards, and shows status on an LCD.</p>
+                </article>
+            </a>
+            </div>
+        </section>
+
+<!-- PROJECT 1 -->
+<article id="turnstile" class="forwardCard">
+    <h2>AI Turnstile for Fare Evasion &mdash; Faculty Research</h2>
+    <p class="dateText"><time datetime="2026">2026</time> &ndash; Present</p>
+    <p>I am working with an NYIT professor on a new turnstile for PATH train stations. The idea is to use a
+        camera to look at how a person&rsquo;s body moves through the gate and tell if they paid or not.</p>
+    <button class="headerBtn turnstileBtn">Show / Hide Details</button>
+    <div class="contentDefaultState turnstileDetails">
+    <ul class="customList">
+        <li>Uses a Raspberry Pi 5, an OAK-D Lite depth camera and a VL53L1X distance sensor</li>
+        <li>Finds 33 points on each person&rsquo;s body to see if they walk through, duck under or jump over</li>
+        <li>Marks each person as paid, no fare, duck, vault or tailgate</li>
+        <li>Only saves body point data, not video or faces</li>
+        <li>We tested it with videos of people going through a mock turnstile</li>
+    </ul>
+    <div class="galleryTwo">
+        <figure>
+            <img src="IMG/turnstile/hardwareconnections.jpg" width="520" height="230" alt="How the power supply, cooler, microSD card, OAK-D Lite camera and VL53L1X sensor connect to the Raspberry Pi 5">
+            <figcaption>Figure 1: How the hardware connects</figcaption>
+        </figure>
+        <figure>
+            <img src="IMG/turnstile/cameraplacement.jpg" width="520" height="331" alt="Side view of the camera mounted 10 feet up and 10 feet past the turnstile, tilted down">
+            <figcaption>Figure 2: Where the camera goes</figcaption>
+        </figure>
+    </div>
+    <figure>
+        <img src="IMG/turnstile/testvideooutput.jpg" width="520" height="308" alt="Test video frames with body points drawn on a person going through a mock turnstile">
+        <figcaption>Figure 3: Body points on our test videos</figcaption>
+    </figure>
+    </div>
+</article>
+
+
+<!-- PROJECT 2 -->
+<article id="mux" class="forwardCard">
+    <h2>4-Channel Analog Multiplexer/Demultiplexer System</h2>
+    <p class="dateText"><time datetime="2024-10">Oct 2024</time> &ndash; <time datetime="2024-12">Dec 2024</time></p>
+    <button class="headerBtn muxBtn">Show / Hide Details</button>
+    <div class="contentDefaultState muxDetails">
+    <ul class="customList">
+        <li>Built a synchronized 4-channel analog signal routing system with a 555 timer clock and 74193
+            counter-driven automatic channel selection</li>
+        <li>Added sample-and-hold stages to keep the signal accurate across channel changes</li>
+        <li>Tested the full signal chain on a breadboard with an oscilloscope and function generator, removing
+            switching artifacts and interference so all four channels were stable</li>
+    </ul>
+    <figure>
+        <img src="IMG/muxdiagram.png" width="720" height="300" alt="Signal chain of the 4-channel analog multiplexer and demultiplexer with a 555 timer and 74193 counter">
+        <figcaption>Figure 4: 4-channel MUX/DEMUX signal chain</figcaption>
+    </figure>
+    </div>
+</article>
+
+
+<!-- PROJECT 3 -->
+<article id="doorlock" class="forwardCard">
+    <h2>Smart Door Lock System with Arduino &amp; RFID</h2>
+    <p class="dateText"><time datetime="2024-08">Aug 2024</time> &ndash; <time datetime="2024-10">Oct 2024</time></p>
+    <button class="headerBtn doorlockBtn">Show / Hide Details</button>
+    <div class="contentDefaultState doorlockDetails">
+    <ul class="customList">
+        <li>Developed an access-control system that checks RFID card UIDs in Arduino firmware</li>
+        <li>Opens a servo lock for registered cards, rejects unknown cards, and shows status on a real-time LCD</li>
+        <li>Set up SPI communication between the Arduino and the RFID module and fixed signal-timing problems
+            during integration</li>
+    </ul>
+    <figure>
+        <img src="IMG/doorlockdiagram.png" width="720" height="300" alt="Block diagram of the Arduino RFID smart door lock: RFID card, MFRC522 reader, Arduino, servo lock and LCD">
+        <figcaption>Figure 5: Smart door lock system</figcaption>
+    </figure>
+    </div>
+</article>
+
+
+<!--  SUMMARY TABLE -->
+<section id="summaryTable" class="forwardCard">
+    <h2>Project Summary</h2>
+    <table title="Project Summary">
+        <caption>Table 2: Project Summary</caption>
+        <thead>
+        <tr>
+            <th colspan="3" id="allProjects">My Projects</th>
+        </tr>
+        <tr>
+            <th id="project">Project</th>
+            <th id="dates">Dates</th>
+            <th id="parts">Key Parts &amp; Tools</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+            <td class="leftDataColumn" headers="allProjects project">AI Fare-Evasion Turnstile</td>
+            <td headers="allProjects dates">2026 &ndash; Present</td>
+            <td headers="allProjects parts">Raspberry Pi 5, OAK-D Lite, VL53L1X, YOLO, MediaPipe</td>
+        </tr>
+        <tr>
+            <td class="leftDataColumn" headers="allProjects project">4-Channel MUX/DEMUX</td>
+            <td headers="allProjects dates">Oct &ndash; Dec 2024</td>
+            <td headers="allProjects parts">555 timer, 74193 counter, sample-and-hold</td>
+        </tr>
+        <tr>
+            <td class="leftDataColumn" headers="allProjects project">Smart Door Lock</td>
+            <td headers="allProjects dates">Aug &ndash; Oct 2024</td>
+            <td headers="allProjects parts">Arduino, MFRC522 RFID, servo, LCD</td>
+        </tr>
+        </tbody>
+    </table>
+</section>
+
+<a href="#banner">Jump to Top of Page</a>
+
+<!-- JavaScript for the show / hide buttons -->
+<script src="details.js"></script>
+
+
+<!--  FOOTER -->
+<footer id="contactinfo">
+    <small>&copy; AQIB JALEES</small>
+    <br> <a href="mailto:aqibjalees01@gmail.com"><small>Contact: aqibjalees01@gmail.com</small></a>
+    <br> <time datetime="2026-12-01"><small>Last Modified 2026-12-01</small></time>
+</footer>
+
+</body>
+</html>
