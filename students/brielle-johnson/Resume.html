@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!--Nothing to change here-->
+<head>
+    <meta charset="UTF-8">
+    <title>Resume of Brielle Johnson</title>
+    <link rel="stylesheet" href="resSS.css">
+</head>
+
+<!--Group Grid divs first-->
+
+<!--dark v light mode-->
+<div>
+    <div class="theme-toggle-wrap">
+        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode" aria-pressed="false">
+        <span class="track">
+            <span class="thumb">
+                <svg class="icon sun" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="18" width="18" fill="currentColor">
+                    <path d="M14.13,14.13Q15,13.25 15,12T14.13,9.88T12,9T9.88,9.88T9,12t0.88,2.13T12,15t2.13-0.88ZM8.46,15.54Q7,14.08 7,12Q7,9.92 8.46,8.46T12,7t3.54,1.46T17,12t-1.46,3.54T12,17q-2.07,0-3.54-1.46ZM5,13H1V11H5v2Zm18,0H19V11h4v2ZM11,5V1h2V5H11Zm0,18V19h2v4H11ZM6.4,7.75L3.88,5.32L5.3,3.85l2.4,2.5L6.4,7.75Zm12.3,12.4l-2.42-2.52l1.32-1.38l2.52,2.43L18.7,20.15ZM16.25,6.4l2.43-2.52L20.15,5.3l-2.5,2.4l-1.4-1.3ZM3.85,18.7l2.53-2.43L7.75,17.6L5.33,20.13L3.85,18.7ZM12,12Z"/>
+                </svg>
+                <svg class="icon moon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="18" width="18" fill="currentColor">
+                    <path d="M7.63,6.4l2.8-3.63q0.3-0.4 0.71-0.59T12,2t0.86,0.19t0.71,0.59l2.8,3.63l4.25,1.43q0.65,0.2 1.03,0.74t0.38,1.19q0,0.3-0.09,0.6t-0.29,0.57l-2.75,3.9l0.1,4.1q0.03,0.88-0.57,1.47T17.03,21q-0.05,0-0.55-0.07L12,19.68L7.53,20.93Q7.4,20.98 7.25,20.99T6.98,21q-0.8,0-1.4-0.6Q4.98,19.8 5,18.93L5.1,14.8L2.38,10.93q-0.2-0.28-0.29-0.57T2,9.75Q2,9.13 2.36,8.59T3.38,7.82L7.63,6.4ZM8.85,8.13L4,9.73L7.1,14.2L7,18.98l5-1.38L17,19l-0.1-4.8L20,9.77L15.15,8.13L12,4L8.85,8.13ZM12,11.5Z"/>
+                </svg>
+            </span>
+        </span>
+        </button>
+    </div>
+
+    <script>
+        (function() {
+            const theme = localStorage.getItem('theme') || 'light';
+            document.documentElement.setAttribute('data-theme', theme);
+        })();
+    </script>
+    <script src="Light v Dark.js" defer></script>
+
+<!--    audio for Moesha journal music-->
+</div>
+<audio id="theme-song" loop muted playsinline preload="auto">
+    <source src="themeSong.mp3" type="audio/mpeg">
+</audio>
+
+<button id="sound-toggle" type="button" aria-pressed="false" aria-label="Unmute music">
+    <svg class="sound-icon sound-off" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+        <path d="M3 9v6h4l5 4V5L7 9H3zm13.5 3a4.5 4.5 0 0 0-2.5-4.03v8.06A4.5 4.5 0 0 0 16.5 12zM14 3.23v2.06a7 7 0 0 1 0 13.42v2.06a9 9 0 0 0 0-17.54z"/>
+        <line x1="3" y1="3" x2="21" y2="21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    </svg>
+    <svg class="sound-icon sound-on" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+        <path d="M3 9v6h4l5 4V5L7 9H3zm13.5 3a4.5 4.5 0 0 0-2.5-4.03v8.06A4.5 4.5 0 0 0 16.5 12zM14 3.23v2.06a7 7 0 0 1 0 13.42v2.06a9 9 0 0 0 0-17.54z"/>
+    </svg>
+</button>
+
+<script src="sound.js" defer></script>
+
+<!--actual resume-->
+<body>
+<div class="resumeName"></div>
+    <h1 id = "TOP">BRIELLE JOHNSON
+        <div class = "twoColumnWrapper">
+            <div class = "leftColumn">
+                <div class = "img">
+                <figure>
+                    <img class="headshot" src="photoB.png"  height="265" alt="Brielle Johnson Headshot" id = "headshot">
+                </figure>
+                    </div>
+            </div>
+            <div class = "rightColumn">
+<!--                education and name-->
+                <p class="glass-card-e">
+                    "Non est ad astra mollis e terris via" ~ Seneca <br><br>
+<!--                    "There is no easy way from the earth to the stars”-->
+                    New York Institute of Technology &#124; Manhattan, NY <br>
+                    Bachelor of Science in Electrical and Computer Engineering Technology &#124; Expected Graduation May 2029 <br>
+                        GPA: [3.72] <br>
+                    <br>
+                    Trinity High School &#124; Euless, TX <br>
+                    High School Diploma &#124; May 2025
+            </div>
+            </div>
+        </div>
+</h1>
+<nav>
+<!--    navigation tool for experience, projects, and contacts-->
+    <nav>
+        <div class="glass-card nav-bar">
+            <button class="nav-btn" data-target="AH">AH</button>
+            <button class="nav-btn" data-target="AA">AA</button>
+            <button class="nav-btn" data-target="TM">TM</button>
+            <button class="nav-btn" data-target="RU">RU</button>
+            <button class="nav-btn" data-target="MB">MB</button>
+            <button class="nav-btn" data-target="PR">PR</button>
+            <button class="nav-btn" data-target="CO">CO</button>
+        </div>
+    </nav>
+
+<!--    body of experience/projects/contact and skills on the right side-->
+    <div class="twoColumnWrapperBody">
+    <div class = "leftColumn">
+        <div class="site-panels">
+            <div class="site-panel" id="AH">
+                <iframe data-src="Aspire_High.html" title="Aspire High"></iframe>
+            </div>
+            <div class="site-panel" id="AA">
+                <iframe data-src="American_Airlines.html" title="American Airlines"></iframe>
+            </div>
+            <div class="site-panel" id="TM">
+                <iframe data-src="Tech medic.html" title="Tech Medic"></iframe>
+            </div>
+            <div class="site-panel" id="RU">
+                <iframe data-src="rutgersUni.html" title="Rutgers"></iframe>
+            </div>
+            <div class="site-panel" id="MB">
+                <iframe data-src="MagBak.html" title="Bakery"></iframe>
+            </div>
+            <div class="site-panel" id="PR">
+                <iframe data-src="PandI.html" title="P and I"></iframe>
+            </div>
+            <div class="site-panel" id="CO">
+                <iframe data-src="Contact.html" title=Contact"></iframe>
+            </div>
+
+            <script src="exp_btn.js" defer></script>
+        </div>
+    </div>
+
+
+        <div class="rightColumnB">
+            <div class="forwardCard">
+                <header>SKILLS</header>
+                <section class="skills-card" aria-labelledby="skills-heading">
+                    <h3 id="skills-heading" class="skills-title">            </h3>
+
+                    <div class="skills-grid" role="list">
+
+                        <div class="skill-group group-electrical" role="listitem">
+                            <h4 class="skill-category">Electrical</h4>
+                            <ul>
+                                <li>Circuit Analysis</li>
+                                <li>Soldering</li>
+                                <li>Oscilloscope</li>
+                                <li>Quartus</li>
+                                <li>Operational Amplifiers</li>
+                                <li>Digital Multimeter</li>
+                            </ul>
+                        </div>
+
+                        <div class="skill-group group-computer" role="listitem">
+                            <h4 class="skill-category">Computer</h4>
+                            <ul>
+                                <li>Python</li>
+                                <li>Java</li>
+                                <li>JavaScript</li>
+                                <li>SQL</li>
+                                <li>CSS</li>
+                                <li>Matlab</li>
+                                <li>HTML</li>
+                            </ul>
+                        </div>
+
+                        <div class="skill-group group-languages" role="listitem">
+                            <h4 class="skill-category">Languages</h4>
+                            <ul>
+                                <li>English (Native)</li>
+                                <li>American Sign Language</li>
+                            </ul>
+                        </div>
+
+                        <div class="skill-group group-tools" role="listitem">
+                            <h4 class="skill-category">Tools</h4>
+                            <ul>
+                                <li>Git / GitHub</li>
+                                <li>VS Code</li>
+                                <li>Microsoft Office</li>
+                                <li>Nucleus</li>
+                                <li>Archer</li>
+                            </ul>
+                        </div>
+
+                    </div>
+                </section>
+        </div>
+    </div>
+
+<footer>
+    <small>
+        &copy; Brielle Johnson
+    </small>
+    <br><small>
+    <a href="mailto:brielle.j913@gmail.com"> Contact: brielle.j913@gmail.com</a><br>
+    <a href="https:www.linkedin.com/in/brielle-j-a6b6b5329">LinkedIn</a><br>
+    <br> <time datetime="2026-10-21">December 10th, 2026<small> Last Modified</small></time>
+</footer>
+</body>
+</html>

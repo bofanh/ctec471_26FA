@@ -1,0 +1,653 @@
+html {
+    font-family: Baskerville, SuperMaples,"Times New Roman", Verdana, Geneva, Tahoma, sans-serif, Arial, Helvetica;
+}
+/* Light mode (default) */
+:root {
+    --bg-color: #c3ad76;
+    --text-color: #203517;
+    --card-bg: #6a0a0a;
+    --border-color: #5a3636;
+}
+/* Dark mode */
+[data-theme="dark"] {
+    --bg-color: #203517;
+    --text-color: #bfae85;
+    --card-bg: #2d2d2d;
+    --border: 2px solid #c3ad76;
+    --border-color: #404040;
+}
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    transition: background-color 0.3s ease, color 0.3s ease;
+    border: 2px solid #4a3232;
+    border-radius: 40px;
+    margin-top: 6px;
+    margin-bottom: 12px;
+}
+.card {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+}
+
+/*#bfae85*/
+.resumeName{
+    /*background-color: #3f5e33;*/
+        display:block;
+        font-size: 12pt;
+        font-family: Verdana, Geneva, Tahoma, sans-serif, Arial, Helvetica;
+        text-align: left;
+        padding: 14px 16px;
+        /*border: 2px solid #132c04;*/
+        border-radius: 40px;
+        margin-top: 6px;
+        margin-bottom: 12px;
+}
+
+.headshot{
+    border: 5px dashed #756233;
+    border-shape: ellipse();
+    display: grid;
+}
+h1{
+    font-family: "Times New Roman", baskerville;
+    font-size: 30pt;
+    text-align: center;
+}
+.glass-card {
+    /* 1. Semi-transparent fill */
+    background: rgba(255, 255, 255, 0.08);
+
+    /* 3. Crisp 1px border & inner light highlight */
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    box-shadow:
+            0 8px 32px rgba(0, 0, 0, 0.2),          /* Outer drop shadow for depth */
+            inset 0 1px 0 rgba(255, 255, 255, 0.4); /* 1px top inner highlight */
+
+    border-radius: 16px;
+    padding: 24px;
+    text-align: center;
+}
+.glass-card-e {
+    /* 1. Semi-transparent fill */
+    background: rgb(248 218 136 / 0.1);
+
+    /* 3. Crisp 1px border & inner light highlight */
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    box-shadow:
+            0 8px 32px rgba(0, 0, 0, 0.2),          /* Outer drop shadow for depth */
+            inset 0 1px 0 rgba(255, 255, 255, 0.4); /* 1px top inner highlight */
+
+    border-radius: 16px;
+    padding: 24px;
+    text-align: center;
+}
+
+nav a {
+    text-decoration: none;
+    /*background: rgb(4 3 3 / 0.1);*/
+    /*    border: 1px solid rgba(255, 255, 255, 0.25);*/
+    /*    box-shadow:*/
+    /*            0 8px 32px rgba(0, 0, 0, 0.2),          !* Outer drop shadow for depth *!*/
+    /*            inset 0 1px 0 rgba(255, 255, 255, 0.4); !* 1px top inner highlight *!*/
+
+        /*border-radius: 16px;*/
+        padding: 24px;
+
+    color: #756540;
+    /*border-shape: circle();*/
+    text-shadow: 2px 2px 2px #12290f;
+    padding: 12px 16px;
+    text-align: center;
+
+}
+nav a:hover {
+    /*background-color: rgb(228 233 218);*/
+    padding: 18px 25px;
+}
+
+nav a:active {
+
+}
+
+.hidden{
+    display: none;
+}
+
+.twoColumnWrapper{
+    display: grid;
+    width: 100%;
+    grid-template-columns: 35% 65%;
+    grid-template-rows: auto;
+    grid-template-areas: "leftColumn rightColumn";
+}
+.leftColumn {
+    grid-area: leftColumn;
+    height: 275px;
+}
+.rightColumn{
+    grid-area: rightColumn;
+    height: 275px;
+}
+
+p{
+    font-size: 12pt;
+}
+
+.twoColumnWrapperBody {
+    display: grid;
+    width: 100%;
+    grid-template-columns: 65% 35%;
+    grid-template-rows: auto;
+    grid-template-areas: "leftColumn rightColumn";
+    gap: 16px;
+    padding: 0 12px;
+    box-sizing: border-box;
+}
+
+.twoColumnWrapperBody .leftColumn {
+    grid-area: leftColumn;
+    min-height: 0;   /* allow shrinking */
+}
+
+.rightColumnB {
+    grid-area: rightColumn;
+    border-left: 1px solid var(--border-color);
+    padding-left: 12px;
+    min-height: 0;
+}
+
+/* Nav bar centers on medium screens */
+@media (max-width: 1024px) {
+    .twoColumnWrapperBody {
+        grid-template-columns: 1fr;         /* stack */
+        grid-template-areas:
+            "leftColumn"
+            "rightColumn";
+        gap: 24px;
+    }
+
+    .rightColumnB {
+        border-left: none;
+        border-top: 1px solid var(--border-color);
+        padding-left: 0;
+        padding-top: 16px;
+    }
+
+    .site-panel { width: 95%; }
+    .site-panel iframe { height: 420px; }
+}
+
+/* Narrow / mobile */
+@media (max-width: 640px) {
+    body {
+        margin-top: 4px;
+        margin-bottom: 6px;
+        border-width: 2px;
+    }
+
+    h1 { font-size: 22pt; }
+
+    .twoColumnWrapper {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "leftColumn"
+            "rightColumn";
+    }
+
+    .leftColumn, .rightColumn {
+        height: auto;
+        min-height: 0;
+    }
+
+    .nav-bar { width: 95%; padding: 8px; gap: 6px; }
+    .nav-btn { padding: 8px 12px !important; font-size: 10pt; }
+
+    .site-panel iframe { height: 300px; }
+
+    .theme-toggle-wrap { top: 8px; right: 8px; }
+}
+
+/* Panels default to hidden */
+.site-panel {
+    display: none;
+    width: 85%;
+    margin: 1rem auto;
+}
+
+/* Show the active panel */
+.site-panel.active {
+    display: block;
+}
+
+.site-panel iframe {
+    width: 100%;
+    height: 500px;
+    border: 0;
+}
+
+/* Nav button styling (buttons don't inherit link styles automatically) */
+.nav-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font: inherit;
+    color: inherit;
+    padding: 0.25em 0.5em;
+}
+
+/* Highlight active nav button */
+.nav-btn.active {
+    text-decoration: underline;
+    font-weight: bold;
+}
+
+/* Optional: hide the old .hidden class usage */
+.hidden { display: none; }
+
+.img{
+    justify-self: center;
+}
+
+iframe{
+    width: 75%;
+    background-color:rgba(156, 124, 124, 0.25);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    box-shadow:
+            0 8px 32px rgb(53 5 5 / 0.2),          /* Outer drop shadow for depth */
+            inset 0 1px 0 rgba(255, 255, 255, 0.4);
+    height: 20%;
+
+}
+/*ouu shi*/
+
+.nav-bar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    padding: 12px;
+    margin: 12px auto;
+    width: fit-content;
+}
+
+/* Override the global circular styling for nav buttons */
+.nav-btn {
+    width: auto ;
+    height: auto;
+    border-radius: 10px ;
+    padding: 10px 16px;
+    background: rgba(255, 255, 255, 0.18);
+    color: inherit;
+    font-weight: bold;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.15s ease;
+}
+
+.nav-btn:hover {
+    background: linear-gradient(45deg, #6a8352 0%, #a4c8bf 50%);
+    transform: translateY(-2px);
+}
+
+/* Active state — the currently open section */
+.nav-btn.active {
+    background: var(--text-color);
+    color: var(--bg-color);
+    box-shadow: 0 0 0 2px var(--border-color);
+}
+
+/* Panels: hidden by default, only shown when .active */
+.site-panel {
+    display: none;
+    width: 85%;
+    margin: 1rem auto;
+}
+.site-panel.active {
+    display: block;
+}
+.site-panel iframe {
+    width: 100%;
+    height: 500px;
+    border: 0;
+    border-radius: 12px;
+}
+
+/* Theme toggle slider */
+.theme-toggle-wrap {
+    position: fixed;
+    top: 16px;
+    right: 16px;
+    z-index: 100;
+}
+
+.theme-toggle {
+    background: none !important;
+    border: none !important;
+    padding: 0 !important;
+    width: auto !important;
+    height: auto !important;
+    cursor: pointer;
+}
+
+.theme-toggle .track {
+    display: block;
+    position: relative;
+    width: 64px;
+    height: 32px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.25);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    transition: background 0.3s ease;
+}
+
+.theme-toggle .thumb {
+    position: absolute;
+    top: 3px;
+    left: 3px;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: #f7e29a;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.3s ease, background 0.3s ease;
+    color: #5a3d00;
+}
+
+/* Slide to the right in dark mode */
+[data-theme="dark"] .theme-toggle .track {
+    background: rgba(0, 0, 0, 0.4);
+}
+[data-theme="dark"] .theme-toggle .thumb {
+    transform: translateX(32px);
+    background: #2c2c3c;
+    color: #f5e9c2;
+}
+
+/* Show only the relevant icon */
+.theme-toggle .moon { display: none; }
+[data-theme="dark"] .theme-toggle .sun { display: none; }
+[data-theme="dark"] .theme-toggle .moon { display: inline-block; }
+
+/*soundsssssss*/
+/* Hide the audio element entirely — it's just a player, not UI */
+#theme-song {
+    display: none;
+}
+
+/* Position the sound button top-left, mirroring the theme toggle on the right */
+#sound-toggle {
+    position: fixed;
+    top: 16px;
+    left: 16px;
+    z-index: 100;
+
+    width: 44px !important;
+    height: 44px !important;
+    padding: 0 !important;
+    border-radius: 50% !important;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    background: rgba(255, 255, 255, 0.25);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    color: inherit;
+    cursor: pointer;
+    transition: background 0.25s ease, transform 0.15s ease;
+}
+
+#sound-toggle:hover {
+    background: rgba(255, 255, 255, 0.4);
+    transform: scale(1.05);
+}
+
+#sound-toggle svg {
+    pointer-events: none;
+}
+
+/* Show the correct icon based on aria-pressed */
+#sound-toggle .sound-on  { display: none; }
+#sound-toggle .sound-off { display: block; }
+
+#sound-toggle[aria-pressed="true"] .sound-on  { display: block; }
+#sound-toggle[aria-pressed="true"] .sound-off { display: none; }
+
+/* Small screens: nudge in from the corner */
+@media (max-width: 640px) {
+    #sound-toggle { top: 8px; left: 8px; width: 38px !important; height: 38px !important; }
+}
+
+header{
+    font-size: 40px;
+    justify-self: center;
+    font-weight: bold;
+}
+
+table{
+    justify-self: center;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+
+
+/*table*/
+
+//* ---------- Palette ---------- */
+:root {
+    --brass:  #b88a2e;
+    --copper: #b3623a;
+    --steel:  #4a6572;
+    --forest: #4f7043;
+
+    --skills-surface: #112705;   /* warm parchment */
+    --skills-ink:     #1f1b16;   /* near-black, warm */
+    --skills-rule:    rgba(31, 27, 22, 0.12);
+    --skills-muted:   rgba(31, 27, 22, 0.55);
+}
+
+[data-theme="dark"] {
+    --skills-surface: #554b29;   /* warm charcoal */
+    --skills-ink:     #ede6d4;   /* warm bone */
+    --skills-rule:    rgba(237, 230, 212, 0.14);
+    --skills-muted:   rgba(237, 230, 212, 0.55);
+}
+
+/* ---------- Card ---------- */
+.skills-card {
+    position: relative;
+
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    box-shadow:
+            0 8px 32px rgba(0, 0, 0, 0.2),          /* Outer drop shadow for depth */
+            inset 0 1px 0 rgba(255, 255, 255, 0.4); /* 1px top inner highlight */
+    padding: 28px 28px 30px;
+    border-radius: 16px;
+    text-align: center;
+    background: rgba(85,75,41, 0.5);
+    color: var(--skills-ink);
+    padding: 28px 28px 30px;
+    font-family: Baskerville, "Times New Roman", serif;
+    overflow: hidden;
+    height: 500px;
+    overflow-y: auto;
+    box-sizing: border-box;
+}
+
+/* bro this is the 5th video with this */
+.skills-card::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 4px;
+    background: linear-gradient(
+            90deg,
+            var(--brass)  0 25%,
+            var(--copper) 25% 50%,
+            var(--steel)  50% 75%,
+            var(--forest) 75% 100%
+    );
+}
+
+/* ---------- Title ---------- */
+.skills-title {
+    margin: 0 0 20px;
+    text-align: center;
+    font-weight: 500;
+    font-size: 23pt;
+    letter-spacing: 0.24em;
+    text-transform: uppercase;
+    color: var(--skills-ink);
+}
+
+/* ---------- Grid ---------- */
+.skills-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px 28px;
+}
+
+@media (max-width: 720px) {
+    .skills-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+    .skills-card { padding: 22px 18px 24px; }
+}
+
+/* ---------- Group ---------- */
+.skill-group {
+    --cat: var(--brass);
+    padding: 2px 0 4px 14px;
+    border-left: 3px solid var(--cat);
+}
+
+.group-electrical { --cat: var(--brass);  }
+.group-computer   { --cat: var(--copper); }
+.group-languages  { --cat: var(--steel);  }
+.group-tools      { --cat: var(--forest); }
+
+/* Category label — small caps, colored */
+.skill-category {
+    margin: 0 0 8px;
+    font-size: 16pt;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    font-weight: 600;
+    color: var(--cat);
+}
+
+/* ---------- Skills list ---------- */
+.skill-group ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    font-size: 10pt;
+    line-height: 1.6;
+    color: var(--skills-ink);
+}
+
+.skill-group li {
+    position: relative;
+    padding-left: 14px;
+}
+
+/* tiny colored square bullet (in the category color) */
+.skill-group li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0.62em;
+    width: 6px;
+    height: 6px;
+    background: var(--cat);
+    transform: rotate(45deg);
+    opacity: 0.8;
+}
+
+/* ---------- The "unique but cool" trait: color-transition hover ---------- */
+.skill-group li {
+    transition: color 0.3s ease, letter-spacing 0.3s ease;
+    cursor: default;
+}
+
+.skill-group li:hover {
+    color: var(--cat);
+    letter-spacing: 0.02em;
+}
+
+/* ---------- Dark-mode polish ---------- */
+[data-theme="dark"] .skills-card {
+    box-shadow: inset 0 0 0 1px rgba(237, 230, 212, 0.06);
+}
+
+[data-theme="dark"] .skill-group li::before {
+    opacity: 1;
+}
+li{
+    font-size: 20px;
+}
+ul{
+    font-size: 20px;
+}
+.twoColumnWrapperBody {
+    display: grid;
+    grid-template-columns: 65% 35%;
+    grid-template-rows: auto;
+    align-items: stretch;      /* both columns share height */
+    gap: 16px;
+    padding: 0 12px;
+}
+
+/* Kill any fixed heights on the columns */
+.twoColumnWrapperBody .leftColumn,
+.twoColumnWrapperBody .rightColumnB {
+    height: auto;
+    min-height: 0;
+}
+
+/* Panels: contain their own scroll, no absolute positioning */
+.site-panel {
+    display: none;
+    width: 100%;
+    height: 500px;              /* matches iframe */
+    overflow: hidden;
+    position: relative;         /* NOT absolute */
+}
+.site-panel.active {
+    display: block;
+}
+.site-panel iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+/* Skills card matches */
+.skills-card {
+    height: 500px;
+    overflow-y: auto;
+    box-sizing: border-box;
+}
+
+/* Footer: give it breathing room, no overlap */
+footer {
+    clear: both;
+    position: relative;
+    margin-top: 24px;
+    padding: 16px;
+    z-index: 1;
+    font-size: 17px;
+}
+
+/* When stacking on mobile, panels don't need fixed height */
+@media (max-width: 1024px) {
+    .twoColumnWrapperBody {
+        grid-template-columns: 1fr;
+    }
+    .site-panel { height: 420px; }
+    .skills-card { height: auto; overflow-y: visible; }
+}
