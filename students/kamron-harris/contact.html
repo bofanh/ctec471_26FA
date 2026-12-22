@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact Me</title>
+    <link rel="stylesheet" href="resumeSheet.css">
+    <link rel="icon" type = "image/paper-icon" href="/project/Paper.ico">
+</head>
+<body>
+<div class="bubble b1"></div>
+<div class="bubble b2"></div>
+<div class="bubble b3"></div>
+<div class="bubble b4"></div>
+<h1>Contact Me</h1>
+<form class="glass-card">
+    <fieldset>
+        <legend>
+            Reason for Contact
+        </legend>
+    <label for="department">Why Contact me?</label>
+    <select size="1" name="department" id="department" required="required" tabindex="4">
+        <option value="" disabled selected>Select one</option>
+        <option>Work/Intern Opportunity</option>
+        <option>Business Correspondence</option>
+        <option>Just Saying HI</option>
+    </select>
+    </fieldset>
+
+    <fieldset>
+        <legend>Customer Information</legend>
+        <label>Name:</label>
+        <input type="text" name="name" id="name" tabindex="5" placeholder="Enter your name...">
+        <br>
+        <label for="email">Email:</label>
+        <input type="email" name="email" id="email" tabindex="6" placeholder="Enter your email address...">
+        <br>
+        <label for="phone">Phone:</label>
+        <input type="tel" name="phone" id="phone" tabindex="7" placeholder="Enter your phone number...">
+        <br>
+        <label for="inquiry">Message:</label>
+        <textarea name="inquiry"
+                  id="inquiry"
+                  cols="50"
+                  rows="2"
+                  required="required"
+                  tabindex="9"
+                  placeholder="Enter your message here...">
+    </textarea>
+    </fieldset>
+    <div class="buttonBox">
+        <input type="submit" name="submit" id="submit" tabindex="4">
+        <input type="reset" name="reset" id="reset">
+    </div>
+</form>
+<br>
+<a href="Resume2.html" class="glass-card2">Back to Main Page</a>
+
+</body>
+</html>

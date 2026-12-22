@@ -1,0 +1,345 @@
+/*this is for link styling*/
+
+
+html, body{
+    background-color: lightblue;
+    font-family: Time New Roman, helvetica, sans-serif;
+    color: black;
+    margin: 0;
+}
+p{
+    font-family: Time New Roman, helvetica, sans-serif;
+}
+nav{
+
+    background: radial-gradient(circle, rgba(238,238,238,1) 0%, rgba(55,55,255,1) 100%) ;
+    color: rgb(240, 240, 240);
+    font-size: 12pt;
+    font-family: Times New Roman, helvetica, sans-serif;
+    padding: 14px 16px;
+    border: 1px solid black;
+    border-radius: 8px;
+    margin-top: 6px;
+    margin-bottom: 12px;
+    text-align: center;
+}
+
+nav a {
+    text-decoration: none;
+    background: linear-gradient(0deg, rgba(255,255,255,1) 0%, rgba(240,240,255,1) 100%) ;
+    color: black;
+    /*background-color: rgb(238, 233, 238);*/
+    padding: 7px 20px;
+    text-shadow: 2px 2px 2px gray;
+    text-align: center;
+
+}
+
+nav a:hover {
+    background: linear-gradient(0deg, rgba(230,230,255,1) 0%, rgba(240, 240, 255, 0.2) 100%) ;
+}
+
+h1{
+    /*background-image: url("../IMG/471.png");*/
+    background-size: 32px 32px;
+    background-repeat: no-repeat;
+    color: black;
+    background-color:transparent;
+    font-size: 18pt;
+    font-weight: bold;
+    font-family: Times New Roman, sans-serif;
+    text-shadow: 2px 2px 2px gray;
+    text-align: center;
+}
+
+h2{
+    color: black;
+    background-color:transparent;
+    font-size: 16pt;
+    font-family: Times New Roman, helvetica, sans-serif;
+    text-align: left;
+    text-shadow: 2px 2px 2px gray;
+    border-bottom:1px solid lightgray;
+}
+h3{
+    background-color: transparent;
+    color: black;
+    font-size: 14pt;
+    font-family: Times New Roman, helvetica, sans-serif;
+    text-align: center;
+    text-shadow: 2px 2px 2px gray;
+    border-bottom:1px solid lightgray;
+}
+img{
+    display: inline-block;
+    margin-right: auto;
+    border-radius: 12px;
+}
+ul{
+    font-family: Times New Roman, helvetica, sans-serif;
+}
+.subtitle{
+    color:black;
+    font-size:14pt;
+    font-family: Times New Roman, helvetica, sans-serif;
+    text-align: center;
+}
+
+.forwardCard{
+    /*background-color: rgb(250,250,250);*/
+    background: linear-gradient(0deg, rgba(238,238,238,1) 0%, rgba(155,155,255,1) 100%) ;
+    color: black;
+    font-size: 12pt;
+    font-family: Times New Roman, helvetica, sans-serif;
+    text-align: left;
+    padding: 12px 20px;
+    border: 1px solid black;
+    border-radius: 8px;
+    margin: 16px 12px;
+}
+
+.forwardCard:hover{
+    /*background-color: rgb(238,238,238);*/
+    background: linear-gradient(0deg, rgb(238,238,238,1) 0%, rgba(255,155,255,1) 100%) ;
+    opacity: 80%;
+    color: black;
+    font-size: 12pt;
+    font-family: Times New Roman, helvetica, sans-serif;
+    text-align: left;
+    padding: 11px 19px;
+    border: 1px solid lightgray;
+    margin: 10px 12px;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+.linkedIn{
+    background: linear-gradient(0deg, rgba(238,238,238,1) 0%, rgba(55,55,255,1) 100%) ;
+    color: black;
+    font-size: 12pt;
+    font-family: Times New Roman, helvetica, sans-serif;
+    text-align: center;
+}
+footer{
+    background-color: lightcyan;
+    color: black;
+    font-size: 12pt;
+    font-family: Times New Roman, helvetica, sans-serif;
+    text-align: center;
+    text-decoration: underline;
+    margin: 0;
+
+}
+
+footer a:link, footer a:hover, footer a:focus{
+    color: black;
+}
+/*footer a:visited{*/
+/*    color: blue;*/
+/*}*/
+footer a:active{
+    color: red;
+}
+table{
+    margin: auto;
+    text-align: center;
+}
+
+tr{
+    border-top: 1px solid black;
+    border-bottom: 1px solid black;
+}
+th{
+    font-family: Times New Roman sans-serif;
+    font-weight: bold;
+    border-top: 1px solid black;
+    border-bottom: 1px solid black;
+}
+td{
+    font-style: italic;
+    border-top: 1px solid black;
+    border-bottom: 1px solid black;
+}
+.emphasizeText {
+    color: rgb(250,0,20);
+    font-style: italic;
+    font-family: Times New Roman, sans-serif;
+}
+.titleImage{
+    float: left;
+    margin-right: 10px;
+    /*margin-left: 10px;*/
+}
+.bangerFont{
+    font-family:Bangers, sans-serif;
+}
+.letterList{
+    list-style-type: lower-alpha;
+}
+.upperLetterList{
+    list-style-type: upper-alpha;
+}
+.squareList{
+    list-style-type: square;
+}
+.customList{
+    list-style-image: url(../IMG/radio-selected.png);
+}
+.customList:hover{
+    list-style-image: url(../IMG/radio-selected-hover.png);
+}
+.fragmentAnchor{
+    all: inherit;
+}
+.leftTitleColumn{
+    font-family: Times New Roman sans-serif;
+    font-weight: bold;
+    border-top: 1px solid black;
+    border-bottom: 1px solid black;
+    width: 100px;
+    font-size: 14px;
+}
+.rightTitleColumn{
+    font-family: Times New Roman sans-serif;
+    font-weight: bold;
+    border-top: 1px solid black;
+    border-bottom: 1px solid black;
+    width: 30px;
+    font-size: 14px;
+}
+.leftDataColumn{
+    font-style: italic;
+    border-top: 1px solid black;
+    border-bottom: 1px solid black;
+    width: 150px;
+    font-size: 14px;
+}
+.rightDataColumn{
+    font-style: italic;
+    border-top: 1px solid black;
+    border-bottom: 1px solid black;
+    width: 30px;
+    font-size: 14px;
+}
+.gallery{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto auto;
+}
+.twoColumnWrapper{
+    display:grid;
+    grid-template-columns: 60fr 40fr;
+    grid-template-rows: auto;
+    grid-template-areas: "leftColumn" "rightColumn";
+}
+.leftColumn{
+    grid-area: leftColumn;
+}
+.rightColumn{
+    grid-area: rightColumn;
+}
+.threeColumnWrapper{
+    display:grid;
+    grid-template-columns: 30fr 30fr 30fr;
+    grid-template-rows: auto;
+    grid-template-areas: "leftColumnFirst" "centerColumnSecond" "rightColumnThird";
+}
+.leftColumnFirst{
+    display: grid;
+    grid-area: leftColumnFirst;
+}
+.centerColumnSecond{
+    display: grid;
+    grid-area: centerColumnSecond;
+}
+.rightColumnThird{
+    display: grid;
+    grid-area: rightColumnThird;
+}
+.title{
+    text-align: center;
+}
+header{
+    display: grid;
+    color: black;
+    font-size: 16pt;
+    font-family: Arial, helvetica, sans-serif;
+    text-align: left;
+}
+@font-face {
+    font-family: Open Sans;
+    src: url("../Fonts/OpenSans-Regular.ttf");
+}
+@font-face {
+    font-family: Open Sans;
+    font-style: italic;
+    src: url("../Fonts/OpenSans-Italic.ttf");
+}
+@font-face {
+    font-family: Open Sans;
+    font-weight: bold;
+    src: url("../Fonts/OpenSans-Bold.ttf");
+}
+@font-face {
+    font-family: Bangers;
+    src: url("../Fonts/Bangers-Regular.ttf");
+}
+.glass-card {
+    font-family: Times New Roman, helvetica, sans-serif;
+    margin: 16px 12px;
+    background: rgba(255, 255, 255, 0.2);
+    padding: 16px 20px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 16px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+}
+dl, dt {
+    font-family: Times New Roman, helvetica, sans-serif;
+}
+.glass-card p{
+    font-family: Times New Roman, helvetica, sans-serif;
+}
+.glass-card2 {
+    font-family: Times New Roman, helvetica, sans-serif;
+    margin: 16px 12px;
+    background: rgba(240, 240, 255, 0.2);
+    padding: 16px 20px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 16px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+}
+/* Floating CSS Bubbles */
+.bubble {
+    position: fixed;
+    border-radius: 50%;
+    background: radial-gradient(
+            circle at 30% 30%,
+            rgba(255, 255, 255, 0.9) 0%,
+            rgba(255, 255, 255, 0.25) 45%,
+            rgba(130, 235, 255, 0.4) 85%,
+            rgba(255, 255, 255, 0.8) 100%
+    );
+    box-shadow: inset 0 0 8px rgba(255, 255, 255, 0.8), 0 4px 12px rgba(0, 85, 135, 0.2);
+    pointer-events: none;
+    animation: floatUp 10s infinite ease-in-out;
+}
+
+.b1 {
+    width: 90px;
+    height: 90px;
+    left: 10%;
+    bottom: 10%;
+    animation-duration: 9s;
+}
+.b2 { width: 50px; height: 50px; left: 22%; top: 20%; animation-duration: 12s; }
+.b3 { width: 120px; height: 120px; right: 12%; bottom: 15%; animation-duration: 11s; }
+.b4 { width: 40px; height: 40px; right: 25%; top: 18%; animation-duration: 8s; }
+
+@keyframes floatUp {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-20px); }
+}
+
