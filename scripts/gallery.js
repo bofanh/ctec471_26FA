@@ -69,8 +69,12 @@ students.forEach(function (student) {
   card.appendChild(makeElement("h3", "", "The project"));
   card.appendChild(makeElement("p", "", student.description));
 
-  card.appendChild(makeElement("h3", "", "What I learned"));
-  card.appendChild(makeElement("p", "", student.learned));
+  // "What I learned" is the student's own words. It is left out of the
+  // card when the student did not write one (an empty string is false).
+  if (student.learned) {
+    card.appendChild(makeElement("h3", "", "What I learned"));
+    card.appendChild(makeElement("p", "", student.learned));
+  }
 
   card.appendChild(makeElement("h3", "", "Built with"));
   const usedList = makeElement("ul", "usedList", "");
