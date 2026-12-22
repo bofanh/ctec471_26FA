@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact</title>
+    <link rel="stylesheet" href="cards1.css">
+    <link rel="icon" href="../IMG/471.ico">
+</head>
+<header id="banner">
+    <h1>Hugo Galvan</h1>
+    <p>
+        hugobirds@gmail.com
+    </p>
+</header>
+
+<nav>
+    <a href="resume.html#education">Education</a>
+    <a href="projects.html">Projects</a>
+    <a href="resume.html#experience">Experience</a>
+    <a href="resume.html#skills">Skills</a>
+    <a href="contact.html">Contact</a>
+</nav>
+<body>
+ <section id="contact" class="card">
+            <h2>Contact Me</h2>
+            <form action="mailto:hugobirds@gmail.com" method="post" enctype="text/plain">
+                <fieldset>
+                    <legend>Send a message</legend>
+
+                    <p>
+                        <label for="fullName">Name:</label>
+                        <input type="text" id="fullName" name="fullName" tabindex="1" required>
+                    </p>
+                    <p>
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" tabindex="2" required>
+                    </p>
+
+                    <p>Reason for contact:</p>
+                    <p>
+                        <input type="radio" id="reasonJob" name="reason" value="job" tabindex="3">
+                        <label for="reasonJob">Job opportunity</label>
+                        <input type="radio" id="reasonQuestion" name="reason" value="question" tabindex="4">
+                        <label for="reasonQuestion">Question</label>
+                        <input type="radio" id="reasonOther" name="reason" value="other" tabindex="5">
+                        <label for="reasonOther">Other</label>
+                    </p>
+
+                    <p>
+                        <label for="message">Message:</label><br>
+                        <textarea id="message" name="message" rows="5" cols="40" tabindex="6"
+                                  placeholder="Write your message here"></textarea>
+                    </p>
+
+                    <div class="buttonBox">
+                        <input type="submit" value="Send" tabindex="7">
+                        <input type="reset" value="Clear" tabindex="8">
+                    </div>
+                </fieldset>
+            </form>
+        </section>
+</body>
+</html>
