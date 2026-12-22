@@ -1,0 +1,1146 @@
+
+/* Haseeb Qamar
+   CTEC 471 Final Resume Website */
+
+/* General styles */
+
+:root {
+    --main-color: #315a77;
+    --light-color: #e7edf2;
+    --border-color: #b9c5cf;
+    --text-color: #222222;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background-color: #f5f5f5;
+    color: var(--text-color);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+h1, h2, h3, h4, p {
+    margin-top: 0;
+}
+
+h1 {
+    font-size: 34px;
+    margin-bottom: 12px;
+}
+
+h2 {
+    font-size: 24px;
+    color: var(--main-color);
+    margin-bottom: 12px;
+}
+
+h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+h4 {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+p {
+    margin-bottom: 15px;
+}
+
+a:link {
+    color: #145c83;
+}
+
+a:visited {
+    color: #375d7b;
+}
+
+a:hover {
+    color: #087c85;
+}
+
+a:active {
+    color: #a45c17;
+}
+
+a:focus,
+button:focus,
+input:focus,
+select:focus,
+textarea:focus,
+summary:focus {
+    outline: 2px solid #315a77;
+    outline-offset: 3px;
+}
+
+img {
+    max-width: 100%;
+}
+
+/* Header and navigation */
+
+.site-header {
+    background-color: var(--light-color);
+    border-bottom: 2px solid #8397a8;
+}
+
+.header-inner {
+    max-width: 1150px;
+    margin: auto;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+}
+
+.brand-text {
+    font-size: 21px;
+    font-weight: bold;
+    color: #222222;
+}
+
+.brand-subtitle {
+    display: block;
+    font-size: 10px;
+    font-weight: normal;
+    letter-spacing: 1px;
+}
+
+.navigation {
+    list-style-type: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 0;
+    padding: 0;
+}
+
+.navigation a {
+    display: block;
+    padding: 8px 12px;
+    text-decoration: none;
+    border: 1px solid transparent;
+    color: #222222;
+    font-size: 14px;
+    transition: background-color 0.2s;
+}
+
+.navigation a:hover {
+    background-color: #d4e0e8;
+    border-color: var(--border-color);
+}
+
+.navigation a[aria-current="page"] {
+    background-color: #ffffff;
+    border-color: var(--border-color);
+    font-weight: bold;
+}
+
+/* Main CSS Grid layout */
+
+.page-shell {
+    max-width: 1150px;
+    margin: 25px auto;
+    padding: 0 15px;
+}
+
+.resume-grid {
+    display: grid;
+    grid-template-columns: 255px minmax(0, 1fr);
+    grid-template-areas: "sidebar content";
+    background-color: white;
+    border: 1px solid var(--border-color);
+}
+
+/* Sidebar */
+
+.sidebar {
+    grid-area: sidebar;
+    padding: 25px 20px;
+    background-color: #f0f3f5;
+    border-right: 1px solid var(--border-color);
+}
+
+.side-eyebrow {
+    font-size: 12px;
+    font-weight: bold;
+    color: var(--main-color);
+    letter-spacing: 1px;
+}
+
+.profile-photo {
+    display: block;
+    width: 100%;
+    height: 245px;
+    object-fit: cover;
+    object-position: center 30%;
+    border: 1px solid var(--border-color);
+    margin: 10px 0 25px;
+}
+
+.sidebar-section {
+    padding: 18px 0;
+    border-top: 1px solid var(--border-color);
+}
+
+.sidebar-section h3 {
+    font-size: 16px;
+    color: var(--main-color);
+}
+
+.sidebar-section p {
+    font-size: 14px;
+}
+
+.side-details {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+.side-details li {
+    margin-bottom: 14px;
+    overflow-wrap: anywhere;
+}
+
+.detail-label {
+    display: block;
+    font-size: 11px;
+    font-weight: bold;
+    color: #555555;
+}
+
+.focus-list {
+    padding-left: 18px;
+    margin-bottom: 0;
+}
+
+.focus-list li {
+    margin-bottom: 6px;
+}
+
+.sidebar-closing {
+    border-top: 1px solid var(--border-color);
+    padding-top: 20px;
+    margin-top: 10px;
+}
+
+.sidebar-closing-label {
+    font-size: 11px;
+    font-weight: bold;
+    color: #555555;
+}
+
+.sidebar-closing strong {
+    display: block;
+    font-size: 21px;
+    color: var(--main-color);
+    margin: 5px 0;
+}
+
+.sidebar-closing span {
+    display: block;
+}
+
+/* Main content */
+
+.resume-content {
+    grid-area: content;
+    padding: 30px;
+    min-width: 0;
+}
+
+.hero,
+.inner-hero {
+    padding-bottom: 25px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.eyebrow {
+    color: var(--main-color);
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+}
+
+.hero-title {
+    font-size: 18px;
+    font-weight: bold;
+    color: var(--main-color);
+}
+
+.hero-description {
+    font-size: 15px;
+}
+
+blockquote {
+    background-color: #f0f3f5;
+    border-left: 4px solid var(--main-color);
+    margin: 20px 0;
+    padding: 12px 15px;
+    font-style: italic;
+}
+
+/* Academic highlights */
+
+.highlights {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.highlight {
+    border: 1px solid var(--border-color);
+    background-color: #f5f7f8;
+    padding: 15px;
+    text-align: center;
+}
+
+.highlight strong {
+    display: block;
+    color: var(--main-color);
+    font-size: 23px;
+}
+
+.highlight small {
+    display: block;
+    font-size: 12px;
+}
+
+/* Buttons and links */
+
+.resume-actions,
+.cta-row,
+.button-box {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+    margin-top: 18px;
+}
+
+.button-link,
+.primary-button {
+    display: inline-block;
+    background-color: var(--main-color);
+    color: white;
+    border: 1px solid var(--main-color);
+    padding: 10px 15px;
+    font-family: inherit;
+    font-size: 13px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.button-link:link,
+.button-link:visited {
+    color: white;
+}
+
+.button-link:hover,
+.primary-button:hover {
+    background-color: #23445b;
+    color: white;
+}
+
+.secondary-button {
+    background-color: #ffffff;
+    color: #222222;
+    border: 1px solid #999999;
+    padding: 10px 15px;
+    font-family: inherit;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.secondary-button:hover {
+    background-color: #e7edf2;
+}
+
+.text-link {
+    font-size: 14px;
+}
+
+/* General sections */
+
+.content-section {
+    padding: 25px 0;
+    border-bottom: 1px solid var(--border-color);
+    scroll-margin-top: 15px;
+}
+
+.section-heading {
+    margin-bottom: 18px;
+}
+
+.section-heading h2 {
+    margin-bottom: 0;
+}
+
+.content-list {
+    padding-left: 22px;
+    margin: 12px 0;
+}
+
+.content-list li {
+    margin-bottom: 7px;
+}
+
+/* Experience and education */
+
+.experience-card,
+.education-card {
+    padding: 18px;
+    border: 1px solid var(--border-color);
+    background-color: #ffffff;
+}
+
+.experience-topline,
+.education-topline {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.organization {
+    color: #555555;
+    font-size: 14px;
+}
+
+.date-pill,
+.education-date {
+    background-color: var(--light-color);
+    padding: 5px 10px;
+    font-size: 12px;
+    border: 1px solid var(--border-color);
+}
+
+.automotive-experience {
+    margin-top: 18px;
+}
+
+.experience-note {
+    background-color: #f0f3f5;
+    padding: 15px;
+    margin-top: 18px;
+    border-left: 3px solid var(--main-color);
+}
+
+.experience-note p {
+    margin-bottom: 0;
+    margin-top: 8px;
+}
+
+.institution {
+    font-size: 12px;
+    font-weight: bold;
+    color: var(--main-color);
+}
+
+.school-link {
+    margin-top: 15px;
+    margin-bottom: 0;
+}
+
+/* Project cards */
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+}
+
+.project-card {
+    border: 1px solid var(--border-color);
+    background-color: #f9fafb;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+}
+
+.project-card:hover {
+    border-color: #8397a8;
+}
+
+.project-number {
+    font-size: 12px;
+    color: var(--main-color);
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.project-card h3 {
+    font-size: 17px;
+}
+
+.project-card p {
+    font-size: 14px;
+}
+
+.project-card a {
+    margin-top: auto;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.project-tag {
+    color: #555555;
+    font-size: 11px !important;
+    font-weight: bold;
+}
+
+/* Project details page */
+
+.jump-panel {
+    padding: 15px;
+    background-color: #f0f3f5;
+    border: 1px solid var(--border-color);
+}
+
+.jump-panel h3 {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.jump-panel ol {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px 20px;
+    padding-left: 22px;
+    margin-bottom: 0;
+}
+
+.jump-panel a {
+    font-size: 14px;
+}
+
+.detail-stack {
+    display: grid;
+    gap: 18px;
+}
+
+.detail-card {
+    border: 1px solid var(--border-color);
+    padding: 20px;
+    background-color: white;
+    scroll-margin-top: 15px;
+}
+
+.detail-card h3 {
+    color: var(--main-color);
+    font-size: 20px;
+}
+
+.detail-index {
+    font-size: 11px;
+    color: #555555;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.detail-tags {
+    font-size: 11px;
+    color: var(--main-color);
+    font-weight: bold;
+    margin-top: 15px;
+    margin-bottom: 0;
+}
+
+/* Expandable information */
+
+.project-details {
+    border: 1px solid var(--border-color);
+    background-color: #f5f7f8;
+    padding: 12px;
+    margin: 12px 0;
+}
+
+.project-details summary {
+    color: var(--main-color);
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.project-details summary:hover {
+    text-decoration: underline;
+}
+
+.project-details[open] summary {
+    margin-bottom: 10px;
+}
+
+.project-details p {
+    margin-top: 10px;
+}
+
+.application-list dt {
+    font-weight: bold;
+    color: var(--main-color);
+}
+
+.application-list dd {
+    margin-left: 15px;
+    margin-bottom: 12px;
+}
+
+/* Automotive image gallery */
+
+.car-photos {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+    margin: 20px 0 10px;
+}
+
+.car-photo {
+    margin: 0;
+    padding: 8px;
+    border: 1px solid var(--border-color);
+    background-color: #ffffff;
+    min-width: 0;
+}
+
+.car-photo img {
+    display: block;
+    width: 100%;
+    height: 240px;
+    object-fit: contain;
+    background-color: #f5f5f5;
+}
+
+.car-photo figcaption {
+    text-align: center;
+    font-weight: bold;
+    font-size: 13px;
+    margin-top: 10px;
+}
+
+.image-note {
+    font-size: 12px;
+    color: #555555;
+    text-align: center;
+}
+
+/* Skills section */
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+}
+
+.skill-panel {
+    padding: 15px;
+    border: 1px solid var(--border-color);
+    background-color: #f5f7f8;
+}
+
+.skill-panel h3 {
+    color: var(--main-color);
+    font-size: 16px;
+}
+
+.skill-panel ul {
+    padding-left: 20px;
+    margin-bottom: 0;
+}
+
+.skill-panel li {
+    margin-bottom: 5px;
+}
+
+/* Tables */
+
+.table-wrap {
+    overflow-x: auto;
+    margin-top: 15px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+}
+
+caption {
+    text-align: left;
+    font-size: 15px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: var(--main-color);
+}
+
+th,
+td {
+    border: 1px solid var(--border-color);
+    padding: 10px;
+    text-align: left;
+    vertical-align: top;
+}
+
+thead th {
+    background-color: #dce6ed;
+}
+
+tbody th {
+    background-color: #edf2f5;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f5f7f8;
+}
+
+tfoot {
+    background-color: #dce6ed;
+    font-weight: bold;
+}
+
+.skill-table {
+    margin-top: 25px;
+}
+
+/* Contact page */
+
+.contact-methods {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+}
+
+.contact-method {
+    border: 1px solid var(--border-color);
+    background-color: #f5f7f8;
+    padding: 15px;
+    overflow-wrap: anywhere;
+}
+
+.contact-method h3 {
+    font-size: 16px;
+}
+
+/* Contact form */
+
+form {
+    margin-top: 20px;
+}
+
+fieldset {
+    border: 1px solid var(--border-color);
+    padding: 18px;
+    margin: 0 0 20px;
+    min-width: 0;
+}
+
+legend {
+    font-weight: bold;
+    font-size: 15px;
+    color: var(--main-color);
+    padding: 0 8px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.form-field {
+    min-width: 0;
+}
+
+.form-field label {
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 7px;
+}
+
+.form-field input[type="text"],
+.form-field input[type="email"],
+.form-field input[type="tel"],
+.form-field select,
+.form-field textarea {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #999999;
+    background-color: #ffffff;
+    font-family: inherit;
+    font-size: 14px;
+    color: #222222;
+}
+
+.form-field textarea {
+    resize: vertical;
+}
+
+.form-field small {
+    display: block;
+    color: #555555;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.full-width {
+    grid-column: 1 / -1;
+}
+
+.choice-fieldset {
+    margin: 0;
+    padding: 10px;
+}
+
+.choice-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.choice-group label {
+    font-weight: normal;
+    margin: 0;
+}
+
+.form-field .checkbox-label {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    font-weight: normal;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    accent-color: var(--main-color);
+}
+
+.form-note {
+    background-color: #f0f3f5;
+    border-left: 3px solid var(--main-color);
+    padding: 12px;
+    font-size: 12px;
+    margin-top: 20px;
+}
+
+/* Page links */
+
+.page-next {
+    margin-top: 25px;
+    padding: 18px;
+    border: 1px solid var(--border-color);
+    background-color: #f0f3f5;
+}
+
+.page-next h2 {
+    font-size: 20px;
+}
+
+/* Footer */
+
+.site-footer {
+    border-top: 1px solid var(--border-color);
+    background-color: var(--light-color);
+}
+
+.footer-inner {
+    max-width: 1150px;
+    margin: auto;
+    padding: 18px 20px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    font-size: 12px;
+}
+
+.footer-inner p {
+    margin: 0;
+}
+
+/* Tablet layout */
+
+@media (max-width: 900px) {
+
+    .header-inner {
+        justify-content: center;
+    }
+
+    .resume-grid {
+        grid-template-columns: 210px minmax(0, 1fr);
+    }
+
+    .sidebar {
+        padding: 20px 15px;
+    }
+
+    .resume-content {
+        padding: 22px;
+    }
+
+    .profile-photo {
+        height: 210px;
+    }
+
+    .highlight strong {
+        font-size: 19px;
+    }
+
+}
+
+/* Smaller tablet and mobile layout */
+
+@media (max-width: 700px) {
+
+    .resume-grid {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "sidebar"
+            "content";
+    }
+
+    .sidebar {
+        border-right: 0;
+        border-bottom: 1px solid var(--border-color);
+    }
+
+    .profile-photo {
+        width: 180px;
+        height: 210px;
+        margin: 10px auto 20px;
+    }
+
+    .navigation {
+        justify-content: center;
+    }
+
+    .resume-content {
+        padding: 20px;
+    }
+
+}
+
+/* Mobile phones */
+
+@media (max-width: 500px) {
+
+    .page-shell {
+        margin: 10px auto;
+        padding: 0 8px;
+    }
+
+    .header-inner {
+        padding: 12px;
+    }
+
+    .navigation a {
+        padding: 6px 8px;
+        font-size: 12px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    h2 {
+        font-size: 21px;
+    }
+
+    .hero-title {
+        font-size: 16px;
+    }
+
+    .project-grid,
+    .skills-grid,
+    .form-grid,
+    .contact-methods,
+    .car-photos,
+    .jump-panel ol {
+        grid-template-columns: 1fr;
+    }
+
+    .highlights {
+        gap: 5px;
+    }
+
+    .highlight {
+        padding: 8px 4px;
+    }
+
+    .highlight strong {
+        font-size: 17px;
+    }
+
+    .highlight small {
+        font-size: 11px;
+    }
+
+    .car-photo img {
+        height: auto;
+    }
+
+    .detail-card,
+    .experience-card,
+    .education-card {
+        padding: 14px;
+    }
+
+    .footer-inner {
+        flex-direction: column;
+    }
+
+}
+
+/* Reduced motion accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    * {
+        transition: none !important;
+    }
+
+}
+
+/* Printable resume */
+
+@media print {
+
+    body {
+        background-color: white;
+        color: black;
+        font-size: 10pt;
+        line-height: 1.4;
+    }
+
+    .site-header,
+    .site-footer,
+    .resume-actions,
+    .contact-section,
+    .page-next,
+    .jump-panel,
+    .button-link,
+    .sidebar .profile-photo,
+    .sidebar .sidebar-closing,
+    .sidebar .sidebar-section:not(:first-of-type),
+    #projects,
+    #career,
+    .skill-table,
+    blockquote {
+        display: none;
+    }
+
+    .page-shell {
+        margin: 0;
+        padding: 0;
+        max-width: none;
+    }
+
+    .resume-grid {
+        display: block;
+        border: 0;
+    }
+
+    .sidebar {
+        background-color: white;
+        border: 0;
+        padding: 0;
+    }
+
+    .sidebar-section {
+        border: 0;
+        padding: 0;
+    }
+
+    .side-eyebrow,
+    .sidebar-section h3 {
+        display: none;
+    }
+
+    .side-details {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .side-details li {
+        margin-bottom: 5px;
+    }
+
+    .resume-content {
+        padding: 0;
+    }
+
+    .content-section {
+        padding: 12px 0;
+    }
+
+    .hero {
+        padding-bottom: 10px;
+    }
+
+    .experience-card,
+    .education-card,
+    .skill-panel,
+    .detail-card {
+        break-inside: avoid;
+        background-color: white;
+        border: 1px solid #cccccc;
+        padding: 10px;
+    }
+
+    h1, h2, h3, a {
+        color: black !important;
+    }
+
+    h1 {
+        font-size: 24pt;
+    }
+
+    h2 {
+        font-size: 16pt;
+    }
+
+    h3 {
+        font-size: 12pt;
+    }
+
+    .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .highlight {
+        background-color: white;
+    }
+
+    @page {
+        margin: 0.5in;
+    }
+
+}
