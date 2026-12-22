@@ -1,0 +1,258 @@
+body {
+    margin: 0;
+    background-color: #c8c8c4;
+    color: #222222;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+
+/* Navigation */
+nav {
+    background-color: #171919;
+    padding: 16px;
+    text-align: center;
+}
+nav a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+    display: inline-block;
+}
+nav .brand {
+    color: #71c4c8;
+    font-size: 20pt;
+    font-weight: bold;
+}
+a:link { color: #167780; }
+
+a:visited { color: #376f75; }
+
+a:hover { text-decoration: underline; }
+
+a:focus { outline: 2px solid #4999a1; }
+
+a:active { color: #b85c36; }
+
+nav a:link, nav a:visited { color: white; }
+
+nav .brand:link, nav .brand:visited { color: #71c4c8; }
+
+/* Header */
+.banner {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: rgb(197 233 234 / 0.55);
+    border-bottom: 3px solid #4999a1;
+}
+h1 {
+    font-size: 42pt;
+    margin-right: 172px;
+    color: #171919;
+}
+.subtitle {
+    color: #167780;
+    font-weight: bold;
+}
+blockquote {
+    max-width: 680px;
+    margin: 24px auto;
+    color: #555555;
+    font-style: italic;
+}
+
+/* Main content and cards */
+
+main {
+    max-width: 1100px;
+    margin: auto;
+    padding: 12px 20px;
+}
+.pageSection {
+    margin: 45px 0;
+}
+h2 {
+    font-size: 26pt;
+    font-family: OpenSans;
+    text-align: center;
+    color: #171919;
+    text-shadow: #ffffff 2px 1px 1px;
+    margin-bottom: 20px;
+}
+h3 {
+    color: #167780;
+    text-shadow: #3a3c3c 1px 1px 1px;
+    margin-top: 0;
+}
+.cardGrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+.forwardCard {
+    background-color: #ffffff;
+    padding: 22px;
+    border: 1px solid #d5d9d7;
+    border-radius: 8px;
+    box-shadow: 2px 2px 5px #dddddd;
+    margin: 0;
+}
+.forwardCard:hover {
+    border-color: #4999a1;
+    background-color: rgb(255 255 255 / 0.65);
+    box-shadow: 3px 3px 9px #535555;
+}
+.role {
+    color: #555555;
+}
+ul {
+    padding-left: 24px;
+}
+li {
+    margin-bottom: 9px;
+    text-align: left;
+}
+
+@font-face {
+    font-family: OpenSans;
+    src: url("/fonts/OpenSans-Regular.ttf");
+}
+
+@font-face {
+    font-family: OpenSans;
+    font-style: italic;
+    src: url("/fonts/OpenSans-Italic.ttf");
+}
+
+@font-face {
+    font-family: OpenSans;
+    font-weight: bold;
+    src: url("/fonts/OpenSans-Bold.ttf");
+}
+
+.skillList {
+    list-style-type: square;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+caption {
+    padding: 10px;
+    font-style: italic;
+}
+th, td {
+    border: 1px solid #bbbbbb;
+    padding: 12px;
+    text-align: left;
+}
+th {
+    background-color: #171919;
+    color: white;
+}
+
+/* Contact form */
+fieldset {
+    border: 1px solid #aaaaaa;
+    padding: 18px;
+}
+legend {
+    font-weight: bold;
+    color: #167780;
+}
+label {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+}
+input[type="text"], input[type="email"], select, textarea {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #999999;
+    border-radius: 4px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.buttonBox { margin-top: 18px;
+}
+.buttonBox input {
+    padding: 10px 18px;
+    margin-right: 10px;
+    border: 0;
+    border-radius: 4px;
+    background-color: #171919;
+    color: white;
+    cursor: pointer;
+}
+.buttonBox input:hover {
+    background-color: #167780;
+}
+
+.formNote {
+    font-size: 10pt;
+    color: #555555;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    background-color: #171919;
+    color: white;
+    padding: 20px;
+    font-size: 10pt;
+}
+footer a:link, footer a:visited {
+    color: #a8e2e4;
+}
+
+/* One column on smaller screens */
+@media (max-width: 700px) {
+    h1 { font-size: 30pt; }
+    .cardGrid { grid-template-columns: 1fr; }
+    nav a { margin: 5px 7px; }
+    main { padding: 10px 14px; }
+}
+
+.profilePic {
+    float: left;
+    width: 200px;
+    height: 200px;
+    margin-right: 20px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.customList {
+    list-style-image: url("../IMG/Python-Logo-PNG-Clipart.png");
+    width: 10px;
+    height: 10px;
+
+
+}
+
+/* Projects page: center the title without a profile picture */
+.projectsBanner h1 {
+    margin-right: 0;
+}
+
+/* Project pictures */
+.projectPhoto { margin: 0; text-align: center; }
+.projectPhoto img { width: 100%; height: auto; border-radius: 8px; }
+.photoPlaceholder { background-color: #eeeeee; border: 1px dashed #999999; padding: 65px 10px; color: #555555; }
+.projectPhoto figcaption { font-style: italic; margin-top: 8px; }
+
+/* Programming skill bullet icons */
+.javaSkill {
+    list-style-image: url("../IMG/java-bullet.png");
+}
+.htmlSkill {
+    list-style-image: url("../IMG/html-css-bullet.png");
+}
+.pythonSkill {
+    list-style-image: url("../IMG/python-bullet.png");
+}
