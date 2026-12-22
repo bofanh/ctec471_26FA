@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Engineering, electronics, and experience design — where systems meet storytelling.">
+
+    <title>John T. LaNave | Portfolio</title>
+
+    <link rel="icon" type="image/jpeg" href="../profile.jpeg">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+<header class="hero" id="banner">
+    <div class="photo-frame">
+        <img src="../profile.jpeg" alt="Portrait of John T. LaNave">
+
+        <svg class="photo-border"
+             viewBox="0 0 300 300"
+             preserveAspectRatio="none"
+             aria-hidden="true">
+            <path class="wave-outer"
+                  d="M 20 12 Q 27 3 34 12 T 62 12 T 90 12 T 118 12 T 146 12 T 174 12 T 202 12 T 230 12 T 258 12 T 280 12 Q 288 12 288 20 Q 297 27 288 34 T 288 62 T 288 90 T 288 118 T 288 146 T 288 174 T 288 202 T 288 230 T 288 258 T 288 280 Q 288 288 280 288 Q 273 297 266 288 T 238 288 T 210 288 T 182 288 T 154 288 T 126 288 T 98 288 T 70 288 T 42 288 T 20 288 Q 12 288 12 280 Q 3 273 12 266 T 12 238 T 12 210 T 12 182 T 12 154 T 12 126 T 12 98 T 12 70 T 12 42 T 12 20 Q 12 12 20 12 Z" />
+
+            <path class="wave-inner"
+                  d="M 28 20 Q 35 11 42 20 T 70 20 T 98 20 T 126 20 T 154 20 T 182 20 T 210 20 T 238 20 T 266 20 T 280 20 Q 280 20 280 28 Q 289 35 280 42 T 280 70 T 280 98 T 280 126 T 280 154 T 280 182 T 280 210 T 280 238 T 280 266 T 280 272 Q 280 280 272 280 Q 265 289 258 280 T 230 280 T 202 280 T 174 280 T 146 280 T 118 280 T 90 280 T 62 280 T 34 280 T 20 280 Q 20 280 20 272 Q 11 265 20 258 T 20 230 T 20 202 T 20 174 T 20 146 T 20 118 T 20 90 T 20 62 T 20 34 T 20 28 Q 20 20 28 20 Z" />
+        </svg>
+    </div>
+
+    <h1>John T. LaNave</h1>
+
+    <p class="tagline">
+        Engineering, electronics, and experience design — where systems meet storytelling.
+    </p>
+
+<p class="contact">
+    New City, NY 10956 &nbsp;|&nbsp;
+    <a href="mailto:Johnlanave33@gmail.com" tabindex="2">Johnlanave33@gmail.com</a>
+    &nbsp;|&nbsp;
+    <a href="https://www.linkedin.com/in/john-lanave-359605246/"
+       target="_blank"
+       rel="noopener noreferrer" tabindex="3">LinkedIn</a>
+</p>
+
+<p class="credentials">
+    <span class="badge">IEEE Student Member</span>
+    <span class="badge">FE Exam &mdash; Sitting Summer 2027</span>
+</p>
+
+    <button class="magic-button" id="sparkle-button" type="button">
+        ✦ Surprise me
+    </button>
+    <span class="visually-hidden" id="surprise-status" aria-live="polite"></span>
+</header>
+
+<nav class="site-nav" aria-label="Portfolio Navigations">
+    <a href="resume.html" tabindex="9">Resume</a>
+    <a href="#contact" tabindex="9">Contact</a>
+    <a href="portfolio.html#projects" tabindex="10">Portfolio</a>
+</nav>
+
+
+<main class="portfolio-main">
+    <section id="projects">
+        <h2>Project Gallery</h2>
+
+        <p class="portfolio-intro">
+            A growing collection of engineering and creative work. Select the project to learn more.
+        </p>
+
+        <div class="project-gallery">
+
+            <a class="fragmentAnchor"
+               href="#project-details"
+               aria-label="View details about the electronics project"
+               tabindex="7">
+
+                <figure class="project-card" id="electronics-project">
+                    <div class="project-thumb">
+                        <img src="../NasaProject.png"
+                             alt="Preview of the electronics and NASA project">
+                    </div>
+
+                    <figcaption>
+                        <strong>Electronics/NASA Project</strong>
+                        <span>Independent project · Electronics · Systems</span>
+                        <span class="project-link-label">View project details →</span>
+                    </figcaption>
+                </figure>
+            </a>
+        </div>
+    </section>
+
+    <section class="project-details" id="project-details">
+        <h2>Project Details</h2>
+        <div class="project-detail-card">
+            <h3>Electronics / NASA Project</h3>
+            <p>
+                This independent project explores circuit behavior, measurement,
+                and the connection between electronics and clear visual feedback.
+                It reflects my interest in building systems that are both technically
+                useful and understandable to the people using them.
+            </p>
+            <a href="mailto:Johnlanave33@gmail.com?subject=Electronics%20Project%20Question">
+                Contact me about this project
+            </a>
+        </div>
+    </section>
+
+<section class="contact-section" id="contact">
+    <h2>Contact</h2>
+
+    <p>
+        Use the form below to get in touch about engineering,
+        technology, or creative projects.
+    </p>
+
+    <form action="mailto:Johnlanave33@gmail.com"
+          method="post"
+          enctype="text/plain">
+
+        <fieldset>
+            <legend>Send a message</legend>
+
+            <div class="form-field">
+                <label for="contact-name">Name</label>
+                <input type="text"
+                       id="contact-name"
+                       name="name"
+                       placeholder="Your name"
+                       required
+                       tabindex="11">
+            </div>
+
+            <div class="form-field">
+                <label for="contact-email">Email</label>
+                <input type="email"
+                       id="contact-email"
+                       name="email"
+                       placeholder="you@example.com"
+                       required
+                       tabindex="12">
+            </div>
+
+            <div class="form-field">
+                <label for="contact-reason">Reason for contact</label>
+                <select id="contact-reason"
+                        name="reason"
+                        required
+                        tabindex="13">
+
+                    <option value="" selected disabled>
+                        Select a reason
+                    </option>
+
+                    <option value="Engineering opportunity">
+                        Engineering opportunity
+                    </option>
+
+                    <option value="Project discussion">
+                        Project discussion
+                    </option>
+
+                    <option value="General question">
+                        General question
+                    </option>
+                </select>
+            </div>
+
+            <div class="form-field">
+                <label for="contact-message">Message</label>
+                <textarea id="contact-message"
+                          name="message"
+                          rows="5"
+                          placeholder="Write your message here..."
+                          required
+                          tabindex="14"></textarea>
+            </div>
+
+            <div class="buttonBox">
+                <button type="submit" tabindex="15">
+                    Send message
+                </button>
+
+                <button type="reset" tabindex="16">
+                    Reset
+                </button>
+            </div>
+        </fieldset>
+    </form>
+</section>
+</main>
+
+<footer class="footer">
+
+    <p>
+        Interested in engineering roles at the intersection of
+        safety, systems, and storytelling.
+    </p>
+
+    <p>
+        <a href="mailto:Johnlanave33@gmail.com" tabindex="17">
+            Johnlanave33@gmail.com
+        </a>
+        &nbsp;|&nbsp;
+
+
+        <a href="https://www.linkedin.com/in/john-lanave-359605246/"
+           target="_blank"
+           rel="noopener noreferrer"
+           tabindex="19">LinkedIn</a>
+    </p>
+
+    <p>
+        <a href="resume.html" tabindex="20">
+            View Resume
+        </a>
+        &nbsp;|&nbsp;
+
+        <a href="#banner" tabindex="21">
+            Jump to Top of Page
+        </a>
+    </p>
+
+    <p>&copy; 2026 John T. LaNave. All rights reserved.</p>
+
+    <p class="last-modified">
+        Last modified:
+        <time datetime="2026-12-09">December 9, 2026</time>
+    </p>
+
+</footer>
+
+
+<script src="script.js"></script>
+</body>
+</html>
