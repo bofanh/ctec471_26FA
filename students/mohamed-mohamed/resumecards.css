@@ -1,0 +1,310 @@
+/* Main Page Styling */
+
+html, body {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: rgb(245, 247, 250);
+    color: rgb(35, 45, 60);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12pt;
+    line-height: 1.5;
+}
+
+/* Header */
+
+.pageHeader {
+    background: linear-gradient(
+            to right,
+            rgb(22, 51, 83),
+            rgb(48, 92, 133)
+    );
+
+    color: white;
+    padding: 24px;
+}
+
+h1 {
+    font-size: 30pt;
+    margin: 0;
+}
+
+h2 {
+    font-size: 19pt;
+    color: rgb(22, 51, 83);
+    margin-top: 0;
+}
+
+h3 {
+    font-size: 14pt;
+    color: rgb(39, 69, 100);
+}
+
+.subtitle {
+    font-size: 16pt;
+    font-style: italic;
+}
+
+/* Navigation */
+
+nav {
+    background-color: white;
+    padding: 14px 20px;
+    border-bottom: 1px solid rgb(210, 217, 225);
+}
+
+nav a {
+    margin-right: 18px;
+    font-weight: bold;
+}
+
+/* Link Styling */
+
+a:link {
+    color: rgb(25, 88, 152);
+}
+
+a:visited {
+    color: rgb(89, 68, 133);
+}
+
+a:hover {
+    color: rgb(177, 75, 28);
+}
+
+a:focus {
+    outline: 2px solid rgb(177, 75, 28);
+}
+
+a:active {
+    color: red;
+}
+
+.pageHeader a:link,
+.pageHeader a:visited {
+    color: white;
+}
+
+/* Resume Grid Layout */
+
+.resumeGrid {
+    display: grid;
+
+    grid-template-columns: 2fr 1fr;
+
+    grid-template-areas: "main side";
+
+    gap: 18px;
+
+    max-width: 1100px;
+
+    margin: 22px auto;
+
+    padding: 0 16px;
+}
+
+.mainContent {
+    grid-area: main;
+}
+
+.sidebar {
+    grid-area: side;
+}
+
+/* Resume Cards */
+
+.forwardCard {
+    background-color: white;
+
+    border: 1px solid rgb(215, 223, 231);
+
+    border-radius: 10px;
+
+    padding: 20px;
+
+    margin-bottom: 18px;
+
+    box-shadow: 2px 3px 8px rgba(0, 0, 0, 0.08);
+}
+
+.forwardCard:hover {
+    border-color: rgb(143, 171, 199);
+}
+
+/* Project Sections */
+
+article {
+    margin-bottom: 22px;
+}
+
+article:last-child {
+    margin-bottom: 0;
+}
+
+/* Skills Lists */
+
+.skillList {
+    list-style-type: square;
+    padding-left: 22px;
+}
+
+/* Career Objective */
+
+blockquote {
+    margin: 10px 0;
+    font-style: italic;
+}
+
+/* Project Images */
+
+figure {
+    margin: 12px 0;
+}
+
+figure img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 6px;
+}
+
+figcaption {
+    font-size: 10pt;
+    color: rgb(90, 98, 110);
+}
+
+/* Coursework Table */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+caption {
+    font-weight: bold;
+    padding: 8px;
+}
+
+th, td {
+    border: 1px solid rgb(190, 200, 212);
+    padding: 9px;
+    text-align: left;
+}
+
+th {
+    background-color: rgb(227, 235, 244);
+}
+
+/* Contact Section */
+
+.contactCard {
+    max-width: 1068px;
+    margin: 18px auto;
+}
+
+/* Contact Form */
+
+fieldset {
+    border: 1px solid rgb(175, 189, 205);
+    border-radius: 6px;
+    padding: 15px;
+}
+
+legend {
+    font-weight: bold;
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+input, select, textarea {
+    display: block;
+
+    width: 100%;
+
+    box-sizing: border-box;
+
+    padding: 8px;
+
+    border: 1px solid rgb(160, 170, 180);
+
+    border-radius: 4px;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    font-size: 11pt;
+}
+
+/* Form Buttons */
+
+.buttonBox {
+    margin-top: 16px;
+}
+
+button {
+    padding: 9px 18px;
+    margin-right: 8px;
+    cursor: pointer;
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    padding: 18px;
+    background-color: rgb(22, 51, 83);
+    color: white;
+}
+
+footer a:link,
+footer a:visited {
+    color: white;
+}
+
+/* Smooth Scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Sticky Navigation */
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: white;
+}
+
+/* Navigation Spacing */
+section {
+    scroll-margin-top: 80px;
+}
+
+/* Expandable Project Information */
+details {
+    margin-top: 10px;
+    margin-bottom: 15px;
+}
+
+summary {
+    color: green;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+summary:hover {
+    text-decoration: underline;
+}
+
+details p {
+    padding-left: 15px;
+}
+/* Project Video */
+video {
+    max-width: 100%;
+    height: auto;
+}
+
