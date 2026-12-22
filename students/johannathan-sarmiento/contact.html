@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Johannathan Sarmiento - NYIT</title>
+    <link rel="icon" href="Logo.webp" type="image/x-icon">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+
+
+<a href="#banner" class="fragmentAnchor">
+    <img src="NYIT.jpg" height="64" width="64" alt="Icon">
+    <h1 id="banner">Contact Johannathan Sarmiento</h1>
+</a>
+<b class="subtitle">
+    Electrical &amp; Computer Engineering Technology | <i>New York Institute of Technology</i> | GPA: 3.7/4.0
+</b>
+
+
+
+<nav id="navigation">
+    <b>
+        <a href="resume.html">Resume</a>
+        <a href="resume.html#main">Education &amp; Experience</a>
+        <a href="resume.html#skills-grid">Skills &amp; Coursework</a>
+        <a href="#contactinfo">Contact Footer</a>
+        <a href="contact.html" class="activeLink">Contact Form</a>
+    </b>
+</nav>
+
+
+
+<div class="jumpLinks">
+    <a href="resume.html"><b>Back to Resume</b></a> |
+    <a href="#contactinfo"><b>Jump to Footer</b></a>
+</div>
+
+
+
+<header>Professional Inquiries &amp; Interview Requests</header>
+<main>
+    <form action="#" method="post" class="forwardCard contactForm">
+        <h2>Get in Touch</h2>
+        <p class="metaLine">
+            <i>Use the form below to reach out regarding job opportunities, interview scheduling, or resume clarifications.</i>
+        </p>
+
+
+        <div class="TwoColumnWrapper">
+            <fieldset>
+                <legend>Reason for Contact</legend>
+                <div class="radioGroup">
+                    <label>
+                        <input type="radio" name="reason" value="Job Application" required>
+                        <strong>Job Application</strong>
+                    </label>
+                    <label>
+                        <input type="radio" name="reason" value="Interview Request">
+                        <strong>Interview Request</strong>
+                    </label>
+
+                    <label>
+                        <input type="radio" name="reason" value="Clarification">
+                        <strong>Resume / Project Clarification</strong>
+                    </label>
+                </div>
+            </fieldset>
+
+
+            <fieldset>
+                <legend>Opportunity Type</legend>
+                <label for="opportunitySelect"><strong>Select a Category:</strong></label>
+                <select name="opportunitySelect" id="opportunitySelect" required>
+                    <option value="">Select One</option>
+                    <option value="Full-Time Engineering Role">Full-Time Engineering Role</option>
+                    <option value="Internship / Co-op">Internship / Co-op</option>
+                    <option value="Interview Scheduling">Interview Scheduling</option>
+                    <option value="General Question / Clarification">General Question / Clarification</option>
+                </select>
+            </fieldset>
+        </div>
+
+
+        <fieldset>
+            <legend>Your Contact Details</legend>
+            <div class="formGrid">
+                <div class="formField">
+                    <label for="name"><strong>Full Name:</strong></label>
+                    <input type="text" name="name" id="name" placeholder="Recruiter or Contact Name" required>
+                </div>
+                <div class="formField">
+                    <label for="company"><strong>Company / Organization:</strong> <em>(Optional)</em></label>
+                    <input type="text" name="company" id="company" placeholder="Company or Department Name">
+                </div>
+                <div class="formField">
+                    <label for="email"><strong>Email:</strong></label>
+                    <input type="email" name="email" id="email" placeholder="name@company.com" required>
+                </div>
+                <div class="formField">
+                    <label for="phone"><strong>Phone:</strong> <em>(Optional)</em></label>
+                    <input type="tel" name="phone" id="phone" placeholder="+1 516-555-1234">
+                </div>
+                <div class="formField">
+                    <label for="preferredDate"><strong>Preferred Interview / Follow-Up Date:</strong></label>
+                    <input type="date" name="preferredDate" id="preferredDate">
+                </div>
+            </div>
+            <div class="formField">
+                <label for="inquiry"><strong>Message / Details:</strong></label>
+                <textarea name="inquiry" id="inquiry" cols="50" rows="4"
+                          placeholder="Share role details, interview availability, or any questions regarding my resume..."
+                          required></textarea>
+            </div>
+        </fieldset>
+
+        <div class="buttonBox">
+            <input type="submit" value="Send Message">
+            <input type="reset" value="Reset Form">
+        </div>
+
+    </form>
+</main>
+
+
+
+<div class="jumpLinks">
+    <a href="resume.html"><b>Back to Resume</b></a> |
+    <a href="#banner"><b>Back to Top</b></a>
+</div>
+
+
+
+<footer id="contactinfo">
+    <small>&copy; Johannathan Sarmiento - NYIT CTEC 471</small>
+    <br>
+    <a href="mailto:jsarmi08@nyit.edu">jsarmi08@nyit.edu</a> |
+    <a href="tel:+15165551234">+1 516-555-1234</a> |
+    <a href="sms:+15165551234">Live Chat (SMS)</a>
+    <br>
+    <time datetime="2026-12-09">
+        <i>Last Modified: 2026-12-09</i>
+    </time>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,400 @@
+body {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 24px;
+    font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    font-weight: normal;
+    background-color: whitesmoke;
+    color: midnightblue;
+    line-height: 1.5;
+}
+
+
+
+/* Header Banner */
+.fragmentAnchor {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    text-decoration: none;
+    margin-bottom: 8px;
+}
+.fragmentAnchor img {
+    border-radius: 8px;
+    object-fit: cover;
+    border: 2px solid goldenrod;
+}
+#banner {
+    margin: 0;
+    color: navy;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 2.1rem;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+}
+.subtitle {
+    display: block;
+    text-align: center;
+    color: dimgray;
+    font-size: 0.95rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+
+
+/* Navigation */
+#navigation {
+    background-color: navy;
+    padding: 12px 16px;
+    border-radius: 8px;
+    border-bottom: 4px solid goldenrod;
+    text-align: center;
+    margin-bottom: 14px;
+}
+#navigation a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 10px;
+    padding: 6px 12px;
+    border-radius: 6px;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+#navigation a:hover,
+#navigation a.activeLink {
+    background-color: gold;
+    color: navy;
+}
+.jumpLinks {
+    text-align: center;
+    margin: 16px 0 22px;
+    font-size: 0.95rem;
+}
+.jumpLinks a {
+    color: steelblue;
+    text-decoration: none;
+    margin: 0 6px;
+}
+.jumpLinks a:hover {
+    color: navy;
+    text-decoration: underline;
+}
+
+
+
+/* Section Headers */
+header {
+    background: linear-gradient(90deg, navy, steelblue);
+    color: white;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.25rem;
+    font-weight: bold;
+    font-variant: small-caps;
+    letter-spacing: 0.6px;
+    padding: 12px 18px;
+    border-radius: 8px;
+    border-left: 6px solid gold;
+    margin: 24px 0 16px;
+}
+
+
+
+/* Uniform Grid Layouts */
+.ThreeColumnWrapper {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    align-items: stretch;
+}
+.TwoColumnWrapper,
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    align-items: stretch;
+}
+
+
+
+/* Uniform Cards with Hover Zoom */
+.forwardCard {
+    background-color: white;
+    border: 1px solid lightsteelblue;
+    border-radius: 8px;
+    padding: 20px 24px;
+    box-shadow: 0 2px 8px lightgray;
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+.forwardCard:hover {
+    transform: scale(1.02);
+    border-color: goldenrod;
+    box-shadow: 0 8px 18px lightgray;
+}
+.forwardCard h2 {
+    margin: 0 0 16px;
+    padding-bottom: 8px;
+    color: steelblue;
+    border-bottom: 2px solid goldenrod;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.3rem;
+    font-weight: bold;
+    font-variant: small-caps;
+}
+.forwardCard h3 {
+    margin: 14px 0 6px;
+    color: navy;
+    font-size: 1.05rem;
+    font-weight: bold;
+}
+.metaLine {
+    color: dimgray;
+    font-size: 0.92rem;
+    font-style: italic;
+    margin: 0 0 10px;
+}
+blockquote {
+    margin: 16px 0 0;
+    padding: 12px 16px;
+    background-color: aliceblue;
+    border-left: 4px solid goldenrod;
+    border-radius: 6px;
+    font-family: Georgia, "Times New Roman", serif;
+    font-style: italic;
+    color: navy;
+}
+
+
+
+/* Unordered & Definition Lists */
+.forwardCard ul {
+    padding-left: 20px;
+    margin: 8px 0;
+}
+.forwardCard ul li {
+    margin-bottom: 8px;
+}
+dl {
+    margin: 8px 0 0;
+}
+dt {
+    font-weight: bold;
+    color: navy;
+}
+dd {
+    margin: 2px 0 10px 16px;
+    color: dimgray;
+}
+
+
+
+/* Ordered List Cards & Two-Column Grid */
+.forwardCard ol {
+    list-style-position: inside;
+    padding-left: 0;
+    margin: 0;
+}
+.forwardCard ol.upperLetterList {
+    list-style-type: upper-alpha;
+}
+.forwardCard ol li {
+    background-color: aliceblue;
+    color: navy;
+    border-left: 4px solid goldenrod;
+    border-radius: 6px;
+    padding: 12px 14px;
+    font-weight: bold;
+}
+.forwardCard ol.twoColumnList {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    padding-left: 0;
+}
+.forwardCard ol.twoColumnList li {
+    margin: 0;
+}
+
+
+
+/* Uniform Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 8px;
+}
+caption {
+    text-align: left;
+    font-weight: bold;
+    font-style: italic;
+    color: dimgray;
+    margin-bottom: 8px;
+}
+th,
+td {
+    padding: 10px 12px;
+    text-align: left;
+    border-bottom: 1px solid lightsteelblue;
+}
+th {
+    background-color: navy;
+    color: white;
+    font-weight: bold;
+}
+tr:nth-child(even) td {
+    background-color: aliceblue;
+}
+
+
+
+/* Contact Form Styling */
+.contactForm {
+    margin-bottom: 20px;
+}
+.contactForm fieldset {
+    border: 1px solid lightsteelblue;
+    border-left: 4px solid goldenrod;
+    border-radius: 8px;
+    background-color: aliceblue;
+    padding: 16px 20px;
+    margin: 0 0 18px;
+    transition: transform 0.25s ease, border-color 0.25s ease;
+}
+.contactForm fieldset:hover {
+    transform: scale(1.01);
+    border-color: goldenrod;
+}
+.contactForm legend {
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: bold;
+    font-variant: small-caps;
+    color: navy;
+    background-color: white;
+    padding: 4px 10px;
+    border: 1px solid lightsteelblue;
+    border-radius: 6px;
+}
+.radioGroup {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin-top: 8px;
+}
+.radioGroup label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+    color: navy;
+}
+.formGrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-bottom: 16px;
+}
+.formField {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+.contactForm input[type="text"],
+.contactForm input[type="email"],
+.contactForm input[type="tel"],
+.contactForm input[type="date"],
+.contactForm select,
+.contactForm textarea {
+    width: 100%;
+    padding: 10px 12px;
+    font-family: inherit;
+    font-size: 0.95rem;
+    color: midnightblue;
+    background-color: white;
+    border: 1px solid lightsteelblue;
+    border-radius: 6px;
+}
+.contactForm input:focus,
+.contactForm select:focus,
+.contactForm textarea:focus {
+    outline: none;
+    border-color: navy;
+}
+.buttonBox {
+    display: flex;
+    gap: 14px;
+    justify-content: flex-end;
+    margin-top: 8px;
+}
+.buttonBox input[type="submit"],
+.buttonBox input[type="reset"] {
+    padding: 10px 22px;
+    font-size: 0.95rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+.buttonBox input[type="submit"] {
+    background-color: navy;
+    color: white;
+    border-bottom: 3px solid goldenrod;
+}
+.buttonBox input[type="submit"]:hover {
+    background-color: steelblue;
+    transform: scale(1.03);
+}
+.buttonBox input[type="reset"] {
+    background-color: lightgray;
+    color: navy;
+}
+.buttonBox input[type="reset"]:hover {
+    background-color: gold;
+    transform: scale(1.03);
+}
+
+
+
+/* Footer */
+footer#contactinfo {
+    margin-top: 24px;
+    padding: 18px;
+    background-color: navy;
+    color: white;
+    text-align: center;
+    border-radius: 8px;
+    border-top: 4px solid goldenrod;
+    line-height: 1.8;
+}
+footer#contactinfo a {
+    color: gold;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 6px;
+}
+footer#contactinfo a:hover {
+    text-decoration: underline;
+}
+
+
+
+/* Responsive */
+@media (max-width: 960px) {
+    .ThreeColumnWrapper,
+    .TwoColumnWrapper,
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+}
+@media (max-width: 700px) {
+    .formGrid {
+        grid-template-columns: 1fr;
+    }
+}
+@media (max-width: 600px) {
+    .forwardCard ol.twoColumnList {
+        grid-template-columns: 1fr;
+    }
+}
