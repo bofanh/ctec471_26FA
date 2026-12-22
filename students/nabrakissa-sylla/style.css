@@ -1,0 +1,1336 @@
+/* ORIGINAL WEBSITE STYLING */
+
+body {
+    background-color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    color: black;
+    font-size: 10pt;
+    margin: 20px;
+}
+
+h1 {
+    background-color: rgb(31, 78, 121);
+    color: white;
+    font-size: 22pt;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    padding: 14px 16px;
+    border-radius: 6px;
+    text-shadow: 2px 2px 2px black;
+}
+
+h2 {
+    background-color: white;
+    color: rgb(31, 78, 121);
+    font-size: 14pt;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 8px;
+    border-bottom: 2px solid rgb(31, 78, 121);
+}
+
+h3 {
+    background-color: white;
+    color: rgb(31, 78, 121);
+    font-size: 11pt;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 5px;
+}
+
+a {
+    color: rgb(31, 78, 121);
+    text-decoration: none;
+}
+
+a:link {
+    color: rgb(31, 78, 121);
+}
+
+a:visited {
+    color: purple;
+}
+
+a:hover {
+    color: steelblue;
+    text-decoration: underline;
+}
+
+a:focus {
+    background-color: steelblue;
+    color: white;
+}
+
+a:active {
+    color: red;
+}
+
+em {
+    color: dimgray;
+}
+
+section,
+aside {
+    background-color: white;
+    padding: 15px;
+    border: 1px solid lightgray;
+    border-radius: 6px;
+}
+
+#skills ul {
+    list-style-type: square;
+}
+
+th,
+td {
+    border: 1px solid silver;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: rgb(31, 78, 121);
+    color: white;
+}
+
+caption {
+    font-weight: bold;
+    padding: 10px;
+}
+
+header {
+    grid-area: header;
+}
+
+nav {
+    grid-area: nav;
+}
+
+#statement {
+    grid-area: aside;
+}
+
+#education {
+    grid-area: education;
+}
+
+#skills {
+    grid-area: skills;
+}
+
+#projects {
+    grid-area: projects;
+}
+
+#work {
+    grid-area: work;
+}
+
+#leadership {
+    grid-area: leadership;
+}
+
+#involvement {
+    grid-area: involvement;
+}
+
+#contact {
+    grid-area: contact;
+}
+
+footer {
+    grid-area: footer;
+}
+
+fieldset {
+    border: 1px solid lightgray;
+    border-radius: 6px;
+    padding: 15px;
+}
+
+legend {
+    color: rgb(31, 78, 121);
+    font-weight: bold;
+}
+
+input,
+textarea,
+select {
+    padding: 6px;
+    margin: 5px;
+    border: 1px solid gray;
+    border-radius: 4px;
+}
+
+.buttonBox {
+    margin-top: 10px;
+}
+
+input[type="submit"],
+input[type="reset"] {
+    background-color: rgb(31, 78, 121);
+    color: white;
+    padding: 8px 12px;
+    border: 1px solid gray;
+    border-radius: 4px;
+}
+
+/* STUDY ABROAD PAGE */
+
+.abroadPage {
+    background-color: #FAF5EB;
+    color: #352B28;
+    font-family: Georgia, serif;
+    font-size: 12pt;
+    margin: 0;
+}
+
+.abroadPage * {
+    box-sizing: border-box;
+}
+
+.abroadPage p {
+    line-height: 1.8;
+}
+
+.abroadPage section {
+    background-color: transparent;
+    border: none;
+    border-radius: 0;
+}
+
+.abroadPage h2 {
+    background-color: transparent;
+    color: #8B3A3A;
+    font-family: Georgia, serif;
+    font-size: 36px;
+    border: none;
+    padding: 0;
+}
+
+.abroadPage h3 {
+    background-color: transparent;
+    color: #352B28;
+    font-family: Georgia, serif;
+    font-size: 23px;
+    padding: 0;
+}
+
+.abroadPage figure {
+    margin: 0;
+}
+
+.abroadPage img {
+    display: block;
+    max-width: 100%;
+}
+
+.abroadPage a {
+    text-decoration: none;
+}
+
+/* STUDY ABROAD NAVIGATION */
+
+.abroadPage .mainNav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #FAF5EB;
+    padding: 20px 40px;
+}
+
+.abroadPage .navName {
+    font-size: 24px;
+    font-weight: bold;
+    color: #8B3A3A;
+}
+
+.abroadPage .navLinks {
+    display: flex;
+    gap: 25px;
+}
+
+.abroadPage .navLinks a {
+    color: #352B28;
+}
+
+.abroadPage .navLinks a:hover {
+    color: #8B3A3A;
+    text-decoration: underline;
+}
+
+/* PARIS BANNER */
+
+.abroadBanner {
+    background-image: url("IMAGES/Portfolio Banner.jpeg");
+    background-size: cover;
+    background-position: center;
+    min-height: 450px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.abroadPage .bannerText {
+    background-color: rgba(250, 245, 235, 0.93);
+    padding: 35px 60px;
+    border: 1px solid #8B3A3A;
+}
+
+.abroadBanner h1 {
+    background-color: transparent;
+    color: #8B3A3A;
+    font-family: Georgia, serif;
+    font-size: 55px;
+    text-shadow: none;
+    padding: 0;
+    margin: 15px 0;
+}
+
+.abroadBanner p {
+    font-size: 16px;
+    letter-spacing: 2px;
+    line-height: normal;
+}
+
+/* STUDY ABROAD SECTION HEADINGS */
+
+.abroadPage .sectionLabel {
+    color: #8B3A3A;
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: normal;
+}
+
+.abroadPage .sectionHeading {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 45px;
+}
+
+.abroadPage .sectionHeading h2 {
+    margin: 15px 0 20px;
+}
+
+.abroadPage .sectionHeading p {
+    line-height: 1.8;
+}
+
+/* STUDY ABROAD INTRODUCTION */
+
+.abroadPage .abroadIntro {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 60px;
+    max-width: 1100px;
+    margin: auto;
+    padding: 70px 40px;
+    align-items: center;
+}
+
+.introText h2 {
+    margin: 15px 0;
+}
+
+.abroadPage .introText h3 {
+    font-size: 20px;
+}
+
+.introDate {
+    color: #75665D;
+    border-bottom: 1px solid #8B3A3A;
+    padding-bottom: 20px;
+}
+
+.introPhoto img {
+    width: 100%;
+    height: 480px;
+    object-fit: cover;
+    border: 1px solid #8B3A3A;
+}
+
+.introPhoto figcaption {
+    font-size: 13px;
+    font-style: italic;
+    text-align: center;
+    margin-top: 10px;
+}
+
+/* ACADEMIC EXPERIENCE */
+
+.abroadPage .abroadCourses {
+    background-color: #EFE5D8;
+    padding: 70px 40px;
+}
+
+/* RESEARCH PRESENTATIONS */
+
+.abroadPage .abroadResearch {
+    padding: 70px 40px;
+}
+
+/* SKETCHBOOK SECTION */
+
+.abroadPage .abroadSketchbook {
+    background-color: #E5E9DF;
+    padding: 70px 40px;
+}
+
+/* ARTWORK GALLERY */
+
+.abroadPage figcaption {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.abroadPage figcaption strong {
+    display: block;
+    color: #8B3A3A;
+    font-size: 17px;
+    margin-bottom: 5px;
+}
+
+.abroadPage figcaption span {
+    display: block;
+    color: #75665D;
+    font-size: 14px;
+}
+
+/* TRAVEL PHOTOGRAPHY */
+
+.abroadPage .abroadGallery {
+    background-color: #EFE5D8;
+    padding: 70px 40px;
+}
+
+/* CLOSING REFLECTION */
+
+.abroadPage .abroadReflection {
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+    padding: 80px 40px;
+}
+
+.abroadReflection p {
+    line-height: 1.9;
+}
+
+.abroadPage .reflectionSignature {
+    font-size: 30px;
+    font-style: italic;
+    color: #8B3A3A;
+    margin-top: 35px;
+}
+
+/* STUDY ABROAD FOOTER */
+
+.abroadPage .abroadFooter {
+    background-color: #8B3A3A;
+    color: #FAF5EB;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.abroadFooter p {
+    font-size: 14px;
+}
+
+.abroadFooter p:first-child {
+    font-size: 20px;
+}
+
+.footerLinks {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin: 25px 0;
+}
+
+.abroadPage .abroadFooter a {
+    color: #FAF5EB;
+}
+
+.abroadPage .abroadFooter a:hover {
+    text-decoration: underline;
+}
+
+/* STUDY ABROAD TABLET RESPONSIVENESS */
+
+@media (max-width: 1000px) {
+    .abroadPage .abroadIntro {
+        gap: 30px;
+    }
+}
+
+/* STUDY ABROAD MOBILE RESPONSIVENESS */
+
+@media (max-width: 700px) {
+    .abroadPage .mainNav {
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px;
+    }
+
+    .abroadPage .navLinks {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+        font-size: 14px;
+    }
+
+    .abroadBanner {
+        min-height: 350px;
+        padding: 20px;
+    }
+
+    .abroadPage .bannerText {
+        padding: 25px 20px;
+    }
+
+    .abroadBanner h1 {
+        font-size: 36px;
+    }
+
+    .abroadBanner p {
+        font-size: 12px;
+    }
+
+    .abroadPage h2 {
+        font-size: 30px;
+    }
+
+    .abroadPage .abroadIntro {
+        grid-template-columns: 1fr;
+    }
+
+    .abroadPage .abroadIntro,
+    .abroadPage .abroadCourses,
+    .abroadPage .abroadResearch,
+    .abroadPage .abroadSketchbook,
+    .abroadPage .abroadGallery,
+    .abroadPage .abroadReflection {
+        padding: 40px 20px;
+    }
+
+    .introPhoto img {
+        height: 350px;
+    }
+}
+
+/* RESUME PAGE */
+
+.resumePage {
+    margin: 0;
+    background: #FAF5EB;
+    color: #352B28;
+    font: 16px/1.65 Georgia, serif;
+}
+
+.resumePage * {
+    box-sizing: border-box;
+}
+
+.resumePage h1,
+.resumePage h2,
+.resumePage h3,
+.resumePage h4 {
+    background: transparent;
+    color: #8B3A3A;
+    font-family: Georgia, serif;
+    text-shadow: none;
+    border: 0;
+    padding: 0;
+    margin: 0 0 12px;
+}
+
+.resumePage h1 {
+    font-size: clamp(32px, 4vw, 48px);
+    text-align: left;
+}
+
+.resumePage h2 {
+    font-size: 30px;
+}
+
+.resumePage h3 {
+    font-size: 21px;
+}
+
+.resumePage p {
+    margin: 8px 0;
+}
+
+.resumePage a,
+.resumePage a:visited {
+    color: #8B3A3A;
+}
+
+.resumePage a:focus {
+    background: transparent;
+    color: #8B3A3A;
+}
+
+/* RESUME NAVIGATION */
+
+.resumePage .mainNav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 5%;
+    background: #FAF5EB;
+    border-bottom: 1px solid #D8C9BA;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.resumePage .navName {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.resumePage .navLinks,
+.resumePage .cv-actions,
+.resumePage .cv-jump {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    align-items: center;
+}
+
+.resumePage .navLinks a {
+    color: #352B28;
+}
+
+/* RESUME PROFILE BANNER */
+
+.resumePage .cv-hero {
+    padding: 45px 24px;
+    background: #EFE5D8 url("IMAGES/Resume Banner.jpeg") center/cover;
+}
+
+.resumePage .cv-hero-inner {
+    max-width: 1050px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 32px;
+    align-items: center;
+    background: rgba(250, 245, 235, 0.96);
+    padding: 30px;
+    border-radius: 18px;
+}
+
+.resumePage .cv-hero-inner img {
+    width: 220px;
+    height: 270px;
+    object-fit: cover;
+    border-radius: 12px;
+    background: #EED5D4;
+}
+
+.resumePage .cv-kicker {
+    font: bold 11px/1.5 Arial, sans-serif;
+    letter-spacing: 1.8px;
+    color: #8B3A3A;
+}
+
+.resumePage .cv-degree {
+    font-size: 19px;
+    font-weight: bold;
+}
+
+.resumePage .cv-minor {
+    font-size: 17px;
+}
+
+.resumePage .cv-location {
+    font-size: 14px;
+    color: #65564D;
+}
+
+/* RESUME BUTTONS */
+
+.resumePage .cv-actions {
+    margin-top: 20px;
+}
+
+.resumePage .cv-button,
+.resumePage .cv-button:visited {
+    display: inline-block;
+    background: #8B3A3A;
+    color: white;
+    border: 1px solid #8B3A3A;
+    padding: 10px 17px;
+    border-radius: 7px;
+    font-size: 14px;
+}
+
+.resumePage .cv-button.secondary {
+    background: transparent;
+    color: #8B3A3A;
+}
+
+.resumePage .cv-button:hover {
+    background: #6D2929;
+    color: white;
+    text-decoration: none;
+}
+
+.resumePage .cv-text-link {
+    display: inline-block;
+    margin-top: 10px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* RESUME MAIN CONTENT */
+
+.resumePage .cv-main {
+    max-width: 1100px;
+    margin: auto;
+    padding: 24px;
+}
+
+.resumePage .cv-jump {
+    justify-content: center;
+    font-size: 13px;
+    border-bottom: 1px solid #D8C9BA;
+    padding: 12px 0 20px;
+}
+
+.resumePage .cv-main > section,
+.resumePage .cv-main > aside {
+    border: 0;
+    border-radius: 14px;
+    background: transparent;
+    padding: 28px;
+    margin: 20px 0;
+    scroll-margin-top: 100px;
+}
+
+/* RESUME CARD LAYOUT */
+
+.resumePage .cv-cards {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.resumePage .cv-card {
+    padding: 22px;
+    border-radius: 12px;
+    min-width: 0;
+    background: #FFFCF5;
+    overflow-wrap: anywhere;
+}
+
+/* RESUME PASTEL COLOR PALETTE */
+
+.resumePage .sage {
+    background: #E2E7D4;
+}
+
+.resumePage .rose {
+    background: #EED5D4;
+}
+
+.resumePage .lavender {
+    background: #E8DEEE;
+}
+
+.resumePage .gold {
+    background: #F0E3C6;
+}
+
+/* ACADEMIC STATISTICS */
+
+.resumePage .cv-stat-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 15px;
+    margin: 22px 0;
+}
+
+.resumePage .cv-stat-grid > div {
+    text-align: center;
+    padding: 20px 8px;
+    border-radius: 12px;
+    font-size: 14px;
+}
+
+.resumePage .cv-stat-grid strong {
+    display: block;
+    font-size: 32px;
+    color: #8B3A3A;
+}
+
+/* RESUME EDUCATION */
+
+.resumePage #education .cv-cards {
+    grid-template-columns: 1fr;
+}
+
+.resumePage #education .cv-card:first-child {
+    grid-column: 1 / -1;
+    background: transparent;
+    padding: 12px 0;
+}
+
+.resumePage #education .cv-card:nth-child(2) {
+    background: #E8DEEE;
+}
+
+.resumePage #education .cv-card:nth-child(3) {
+    background: #F0E3C6;
+}
+
+.resumePage .cv-entry-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 18px;
+}
+
+.resumePage .cv-entry-header > div {
+    min-width: 0;
+}
+
+.resumePage .cv-date {
+    font-size: 13px;
+    color: #65564D;
+    font-style: italic;
+}
+
+.resumePage .cv-entry-header > .cv-date {
+    flex-shrink: 0;
+    text-align: right;
+}
+
+/* PROFESSIONAL EXPERIENCE */
+
+.resumePage #work {
+    background: #E2E7D4;
+}
+
+.resumePage #work .cv-cards {
+    grid-template-columns: 1fr;
+    gap: 0;
+}
+
+.resumePage #work .cv-card {
+    background: transparent;
+    border-bottom: 1px solid #BCC7AE;
+    border-radius: 0;
+    padding: 20px 0;
+}
+
+.resumePage #work .cv-card:last-child {
+    border-bottom: 0;
+}
+
+.resumePage #work h2,
+.resumePage #work h3 a {
+    color: #526747;
+}
+
+.resumePage .cv-role {
+    font-weight: bold;
+    color: #8B3A3A;
+}
+
+/* EXPANDABLE RESPONSIBILITIES */
+
+.resumePage .cv-details {
+    margin: 14px 0;
+    font-size: 14px;
+}
+
+.resumePage summary {
+    cursor: pointer;
+    color: #8B3A3A;
+    font-weight: bold;
+}
+
+.resumePage .cv-details ul {
+    padding-left: 22px;
+}
+
+/* LEADERSHIP AND COMMUNITY INVOLVEMENT */
+
+.resumePage .cv-org {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* TECHNICAL SKILLS */
+
+.resumePage #skills {
+    background: #E8DEEE;
+}
+
+.resumePage #skills .cv-card {
+    background: transparent;
+    padding: 10px;
+}
+
+.resumePage #skills .cv-skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    list-style: none;
+    padding: 0;
+}
+
+.resumePage .cv-skills li {
+    background: #FFFCF5;
+    border-radius: 7px;
+    padding: 6px 12px;
+    font-size: 14px;
+}
+
+/* TECHNICAL PROJECTS */
+
+.resumePage #projects {
+    background: #F0E3C6;
+    overflow-x: auto;
+}
+
+.resumePage table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #FFFCF5;
+    font-size: 14px;
+}
+
+.resumePage th {
+    background: #8B3A3A;
+    color: white;
+}
+
+.resumePage td,
+.resumePage th {
+    border: 1px solid #D8C9BA;
+}
+
+/* FEATURES AND RECOGNITION */
+
+.resumePage #recognition .cv-cards {
+    grid-template-columns: 1fr;
+}
+
+.resumePage .cv-feature h3 {
+    font-size: 28px;
+}
+
+/* CONTACT SECTION */
+
+.resumePage #contact {
+    background: #EED5D4;
+    text-align: center;
+}
+
+.resumePage #contact .cv-actions {
+    justify-content: center;
+}
+
+.resumePage .cv-contact-details {
+    margin-top: 22px;
+}
+
+.resumePage form {
+    max-width: 650px;
+    margin: 25px auto;
+    text-align: left;
+}
+
+.resumePage fieldset {
+    background: #FFFCF5;
+    min-width: 0;
+    border-color: #CBB8A7;
+}
+
+.resumePage legend {
+    color: #8B3A3A;
+}
+
+.resumePage #contact label {
+    display: block;
+    margin-top: 12px;
+}
+
+.resumePage input[type="text"],
+.resumePage input[type="email"],
+.resumePage textarea {
+    width: 100%;
+    margin: 5px 0;
+    padding: 10px;
+    font: inherit;
+}
+
+.resumePage #contact input[type="text"],
+.resumePage #contact input[type="email"],
+.resumePage #contact textarea {
+    border: 1px solid #CBB8A7;
+    border-radius: 6px;
+    background: #FAF5EB;
+}
+
+.resumePage input[type="submit"],
+.resumePage input[type="reset"] {
+    background: #8B3A3A;
+    border: 0;
+    cursor: pointer;
+}
+
+.resumePage #contact input[type="submit"],
+.resumePage #contact input[type="reset"] {
+    color: white;
+    border-radius: 6px;
+    padding: 10px 18px;
+}
+
+/* BACK TO TOP */
+
+.resumePage .cv-top {
+    text-align: center;
+}
+
+/* RESUME FOOTER */
+
+.resumePage .cv-footer {
+    background: #8B3A3A;
+    color: #FAF5EB;
+    padding: 30px;
+    text-align: center;
+}
+
+.resumePage .cv-footer a,
+.resumePage .cv-footer a:visited {
+    color: #FAF5EB;
+}
+
+.resumePage .cv-footer .footerLinks {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 18px;
+}
+
+/* KEYBOARD ACCESSIBILITY */
+
+.resumePage a:focus-visible,
+.resumePage summary:focus-visible {
+    outline: 2px solid #8B3A3A;
+    outline-offset: 4px;
+}
+
+.resumePage .cv-footer a:focus-visible {
+    outline-color: #FAF5EB;
+}
+
+/* RESUME MOBILE RESPONSIVENESS */
+
+@media (max-width: 700px) {
+    .resumePage .mainNav {
+        flex-direction: column;
+        gap: 12px;
+        position: static;
+    }
+
+    .resumePage .navLinks {
+        justify-content: center;
+    }
+
+    .resumePage .cv-hero-inner,
+    .resumePage .cv-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .resumePage .cv-hero-inner {
+        text-align: center;
+        padding: 20px;
+    }
+
+    .resumePage .cv-hero-inner img {
+        margin: auto;
+        width: 180px;
+        height: 225px;
+    }
+
+    .resumePage h1 {
+        text-align: center;
+    }
+
+    .resumePage .cv-actions {
+        justify-content: center;
+    }
+
+    .resumePage .cv-main {
+        padding: 12px;
+    }
+
+    .resumePage .cv-main > section,
+    .resumePage .cv-main > aside {
+        padding: 18px;
+    }
+
+    .resumePage .cv-stat-grid {
+        gap: 6px;
+    }
+
+    .resumePage .cv-stat-grid strong {
+        font-size: 22px;
+    }
+
+    .resumePage .cv-entry-header {
+        flex-direction: column;
+        gap: 4px;
+    }
+
+    .resumePage .cv-entry-header > .cv-date {
+        text-align: left;
+    }
+
+    .resumePage #projects table {
+        display: block;
+        overflow-x: auto;
+    }
+}
+
+/* PORTFOLIO MOBILE RESPONSIVENESS */
+
+@media (max-width: 700px) {
+    /* Study Abroad Photo Collage */
+
+    .abroadPage .photoCollage {
+        column-count: 3;
+        column-gap: 20px;
+    }
+
+    .abroadPage .photoCollage .forwardCard {
+        display: inline-block;
+        width: 100%;
+        margin: 0 0 20px;
+        padding: 0;
+        break-inside: avoid;
+        box-sizing: border-box;
+    }
+
+    .abroadPage .photoCollage img {
+        display: block;
+        width: 100%;
+        height: auto;
+    }
+
+    .abroadPage .photoCollage figcaption {
+        padding: 10px;
+        font-size: 13px;
+        line-height: 1.5;
+        text-align: center;
+    }
+
+    /* Tablet */
+
+    @media screen and (max-width: 900px) {
+        .abroadPage .photoCollage {
+            column-count: 2;
+        }
+    }
+
+    /* Mobile */
+
+    @media screen and (max-width: 500px) {
+        .abroadPage .photoCollage {
+            column-count: 1;
+        }
+    }
+}
+
+.abroadPage .photoCollage {
+    column-count: 4;
+    column-gap: 15px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.abroadPage .photoCollage .forwardCard {
+    display: inline-block;
+    width: 100%;
+    margin: 0 0 15px;
+    padding: 0;
+    break-inside: avoid;
+    box-sizing: border-box;
+}
+
+.abroadPage .photoCollage img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.abroadPage .photoCollage figcaption {
+    padding: 8px;
+    font-size: 12px;
+    line-height: 1.4;
+    text-align: center;
+}
+
+@media screen and (max-width: 1000px) {
+    .abroadPage .photoCollage {
+        column-count: 3;
+    }
+}
+
+@media screen and (max-width: 750px) {
+    .abroadPage .photoCollage {
+        column-count: 2;
+    }
+}
+
+@media screen and (max-width: 450px) {
+    .abroadPage .photoCollage {
+        column-count: 1;
+    }
+}
+
+/* Academic Experience Cards */
+
+.abroadPage .twoColumnWrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    max-width: 1000px;
+    margin: 25px auto;
+}
+
+.abroadPage .twoColumnWrapper .forwardCard {
+    background-color: #FAF5EB;
+    padding: 15px;
+    border-radius: 8px;
+    min-width: 0;
+}
+
+.abroadPage .twoColumnWrapper figure {
+    margin: 0;
+}
+
+.abroadPage .twoColumnWrapper img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.abroadPage .twoColumnWrapper figcaption {
+    font-size: 12px;
+    text-align: center;
+    padding: 8px;
+}
+
+.abroadPage .cardText {
+    padding: 15px;
+}
+
+@media screen and (max-width: 700px) {
+    .abroadPage .twoColumnWrapper {
+        grid-template-columns: 1fr;
+    }
+}
+
+.abroadPage .reflectionSignature {
+    text-align: center;
+    width: 100%;
+}
+
+.abroadPage .abroadIntro {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+    max-width: 1100px;
+    margin: 40px auto;
+}
+
+.abroadPage .introPhoto {
+    margin: 0;
+}
+
+.abroadPage .introPhoto img {
+    width: 100%;
+    height: auto;
+    max-height: 500px;
+    object-fit: contain;
+}
+
+@media screen and (max-width: 700px) {
+    .abroadPage .abroadIntro {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Navigation Styling */
+
+.abroadPage .mainNav .navName {
+    color: #8B3A3A;
+    font-weight: bold;
+    cursor: default;
+}
+
+.abroadPage .mainNav .navLinks a,
+.abroadPage .mainNav .navLinks a:visited {
+    color: #8B3A3A;
+    font-weight: bold;
+    text-decoration: none;
+    background: transparent;
+    border-bottom: 1px solid #8B3A3A;
+    padding-bottom: 5px;
+}
+
+.abroadPage .mainNav .navLinks a:hover {
+    color: black;
+    text-decoration: none;
+    background: transparent;
+    border-bottom-color: black;
+}
+
+.abroadPage .introPhoto,
+.abroadPage .introPhoto img {
+    border: none;
+    background: transparent;
+    box-shadow: none;
+}
+
+.resumePage .mainNav .navLinks a,
+.resumePage .mainNav .navLinks a:visited,
+.resumePage .mainNav .navLinks a.active {
+    color: #8B3A3A;
+    font-weight: bold;
+    text-decoration: none;
+    border-bottom: none;
+    background: transparent;
+}
+
+.resumePage .mainNav .navLinks a:hover {
+    color: black;
+    text-decoration: none;
+}
+
+.resumePage .mainNav .navName {
+    color: #8B3A3A;
+    font-weight: bold;
+    cursor: default;
+}
+
+.resumePage .mainNav .navLinks a {
+    color: #8B3A3A;
+    font-weight: bold;
+    border-bottom: 1px solid #8B3A3A;
+    padding-bottom: 5px;
+}
+
+.resumePage .mainNav .navLinks a:hover {
+    color: black;
+    border-bottom-color: black;
+}
