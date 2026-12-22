@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Rida Mohamed | Portfolio</title>
+    <link rel="icon" href="../project/2413134.ico" type="image/x-icon">
+    <link rel="stylesheet" href="final.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+
+<!-- Skip link: lets keyboard users jump past the header and menu -->
+<a class="skipLink" href="#main">Skip to main content</a>
+
+<!-- ===== HEADER ===== -->
+<header id="banner" class="hero">
+    <img class="avatar" src="../project/Profile.jfif" height="110" width="110" alt="Headshot of Rida Mohamed">
+    <h1>Rida Mohamed</h1>
+    <p class="tagline">Project Portfolio</p>
+    <p class="heroLinks">
+        <a href="https://www.linkedin.com/in/rida-mohamed" target="_blank" title="LinkedIn profile (opens in new tab)">LinkedIn</a>
+        <a href="resume.html" title="Back to resume">Resume</a>
+        <button class="themeBtn" type="button">Dark Mode</button>
+    </p>
+</header>
+
+<!-- ===== NAVIGATION: links back to resume (cross-page fragments) ===== -->
+<nav id="navigation">
+    <a href="resume.html">Resume</a>
+    <a href="#daedalus">Daedalus</a>
+    <a href="#smarthome">Smart Home</a>
+    <a href="#antenna">Antenna</a>
+    <a href="#buck">Buck Converter</a>
+    <a href="resume.html#contact">Contact</a>
+</nav>
+
+<!-- ===== MAIN CONTENT ===== -->
+<main id="main" class="content full">
+
+    <!-- Project Daedalus -->
+    <section class="forwardCard">
+        <h2 id="daedalus" class="sectionToggle" tabindex="0">Project Daedalus / Micro Mouse</h2>
+        <p class="dates"><time datetime="2025-09">September 2025</time> &ndash; <time datetime="2026-05">May 2026</time></p>
+        <p>
+            Designed and developed an autonomous micro mouse robot utilizing embedded systems, sensor-based navigation,
+            and real-time pathfinding algorithms for maze-solving applications. The design went through several revisions,
+            from early CAD models to the final assembled build.
+        </p>
+        <div class="gallery">
+            <figure>
+                <img src="../project/daedalus_v1.png" alt="Project Daedalus version 1 CAD model">
+                <figcaption>Figure 1: Version 1 (CAD)</figcaption>
+            </figure>
+            <figure>
+                <img src="../project/daedalus_v4.png" alt="Project Daedalus version 4 CAD model with dual breadboards">
+                <figcaption>Figure 2: Version 4 (CAD)</figcaption>
+            </figure>
+            <figure>
+                <img src="../project/daedalus_final.png" alt="Final assembled Project Daedalus micro mouse robot">
+                <figcaption>Figure 3: Final build</figcaption>
+            </figure>
+        </div>
+
+        <h3 class="docHeading">Project Documents</h3>
+        <div class="docGrid">
+            <a href="Daedalus_EasyEDA_Pin_to_Pin_Connection_Table.pdf" target="_blank" class="docCard" title="Open PDF in a new tab">
+                <img src="doc_pin_table.jpg" alt="First page of the EasyEDA pin-to-pin connection table">
+                <span class="docTitle">EasyEDA Pin-to-Pin Connection Table</span>
+                <span class="docMeta">PDF &middot; 12 pages</span>
+            </a>
+        </div>
+        <p>
+            Wiring reference documenting every connection between the microcontroller, sensors, motor drivers,
+            power distribution, and peripherals &ndash; used during schematic design, PCB development, assembly, and troubleshooting.
+        </p>
+    </section>
+
+    <!-- Smart Home -->
+    <section class="forwardCard">
+        <h2 id="smarthome" class="sectionToggle" tabindex="0">Smart Home Automation System</h2>
+        <p class="dates"><time datetime="2025-12">December 2025</time> &ndash; <time datetime="2026-04">April 2026</time></p>
+        <p>
+            Developed an IoT-based smart home automation system using ESP8266 NodeMCU, relay modules, and environmental
+            sensors, enabling remote appliance control through mobile and voice interfaces.
+        </p>
+
+        <h3 class="docHeading">Project Documents</h3>
+        <div class="docGrid">
+            <a href="Smart_Home_Automation_Lab_Report.pdf" target="_blank" class="docCard" title="Open PDF in a new tab">
+                <img src="doc_smart_home_report.jpg" alt="First page of the Smart Home Automation System lab report">
+                <span class="docTitle">Smart Home Automation System Lab Report</span>
+                <span class="docMeta">PDF &middot; 3 pages</span>
+            </a>
+        </div>
+        <p>
+            Lab report covering hardware selection, ESP8266 NodeMCU integration, sensor interfacing, relay control circuits,
+            firmware development, mobile app connectivity through Blynk, and system validation.
+        </p>
+    </section>
+
+    <!-- Antenna -->
+    <section class="forwardCard">
+        <h2 id="antenna" class="sectionToggle" tabindex="0">Antenna Radiation Pattern Visualization</h2>
+        <p class="dates"><time datetime="2025-10">October 2025</time> &ndash; <time datetime="2026-04">April 2026</time></p>
+        <p>
+            Created MATLAB-based antenna radiation pattern visualizations using polar and gain plots to analyze directivity,
+            signal propagation characteristics, and electromagnetic field distribution.
+        </p>
+    </section>
+
+    <!-- Buck converter -->
+    <section class="forwardCard">
+        <h2 id="buck" class="sectionToggle" tabindex="0">DC-DC Buck Converter Simulation</h2>
+        <p class="dates"><time datetime="2025-10">October 2025</time> &ndash; <time datetime="2026-04">April 2026</time></p>
+        <p>
+            Developed and analyzed a DC-DC buck converter in MATLAB/Simulink, evaluating PWM-based voltage regulation,
+            switching behavior, output ripple, and power conversion performance.
+        </p>
+        <a class="backToTop" href="#banner">Jump to Top of Page &uarr;</a>
+        <a class="backToTop" href="resume.html#projects">Back to Resume Projects</a>
+    </section>
+
+</main>
+
+<!-- Back-to-top button: shown by app.js after scrolling down -->
+<a href="#banner" class="toTopBtn" title="Back to top">&uarr;</a>
+
+<!-- ===== FOOTER (last element in body) ===== -->
+<footer id="contactinfo">
+    <p>&copy; <span id="year">2026</span> Rida Mohamed</p>
+    <p><a href="mailto:rmoham30@nyit.edu">Contact: rmoham30@nyit.edu</a></p>
+    <p><time datetime="2026-12-05">Last Modified 2026-12-05</time></p>
+</footer>
+</body>
+</html>

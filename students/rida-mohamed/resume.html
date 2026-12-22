@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Rida Mohamed | Resume</title>
+    <meta name="description" content="Rida Mohamed - Electrical and Computer Engineering Technology student at NYIT. Embedded systems, PCB design, circuit simulation, and AI systems evaluation.">
+    <link rel="icon" href="../project/2413134.ico" type="image/x-icon">
+    <link rel="stylesheet" href="final.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+
+<!-- Skip link: lets keyboard users jump past the header and menu -->
+<a class="skipLink" href="#main">Skip to main content</a>
+
+<!-- ===== HEADER: photo, name, headline, quick links ===== -->
+<header id="banner" class="hero">
+    <img class="avatar" src="../project/Profile.jfif" height="110" width="110" alt="Headshot of Rida Mohamed">
+    <h1>Rida Mohamed</h1>
+    <p class="tagline">Electrical &amp; Computer Engineering Technology &middot; Embedded Systems &middot; PCB Design</p>
+    <p class="heroLinks">
+        <a href="https://www.linkedin.com/in/rida-mohamed" target="_blank" title="LinkedIn profile (opens in new tab)">LinkedIn</a>
+        <a href="mailto:rmoham30@nyit.edu" title="Email Rida">Email</a>
+        <a href="../project/Rida%20Mohamed%20Resume%20Most%20Recent.pdf" download title="Download PDF resume">Download PDF</a>
+        <button class="themeBtn" type="button">Dark Mode</button>
+    </p>
+</header>
+
+<!-- ===== NAVIGATION: fragment links + link to second page ===== -->
+<nav id="navigation">
+    <a href="#profile">Profile</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+    <a href="portfolio.html">Portfolio</a>
+</nav>
+
+<!-- ===== SIDEBAR: quick facts, tools, contact ===== -->
+<aside class="sidebar">
+    <section class="forwardCard">
+        <h2>Quick Facts</h2>
+        <ul class="stats">
+            <li><b>3.8</b> GPA</li>
+            <li><b>50+</b> systems repaired</li>
+            <li><b>100+</b> users supported</li>
+            <li><b>20%</b> less downtime</li>
+        </ul>
+    </section>
+
+    <section class="forwardCard">
+        <h2>Tools</h2>
+        <ul class="tags">
+            <li>AutoCAD</li><li>MATLAB</li><li>Simulink</li><li>LTSpice</li><li>Multisim</li>
+            <li>Arduino</li><li>ESP8266</li><li>KiCad</li><li>ExpressPCB</li>
+        </ul>
+    </section>
+
+    <section class="forwardCard">
+        <h2>Reach Me</h2>
+        <ul class="contactList">
+            <li><a href="mailto:rmoham30@nyit.edu">rmoham30@nyit.edu</a></li>
+            <li><a href="https://www.linkedin.com/in/rida-mohamed" target="_blank">linkedin.com/in/rida-mohamed</a></li>
+        </ul>
+    </section>
+</aside>
+
+<!-- ===== MAIN CONTENT ===== -->
+<main id="main" class="content">
+
+    <!-- Profile -->
+    <section class="forwardCard">
+        <h2 id="profile" class="sectionToggle" tabindex="0">Profile</h2>
+        <blockquote>
+            Electrical and Computer Engineering Technology student with hands-on experience as a Technology Services Assistant,
+            skilled in assembling, testing, and troubleshooting electronic and computer hardware systems. Experienced in collaborating
+            with engineers to optimize circuit performance and system reliability for over 100 users, with knowledge of Circuit Analysis,
+            Digital Electronics, Microcomputers, and Communication Circuits.
+        </blockquote>
+    </section>
+
+    <!-- Employment experience -->
+    <section class="forwardCard">
+        <h2 id="experience" class="sectionToggle" tabindex="0">Employment Experience</h2>
+        <div class="timeline">
+
+        <article>
+            <h3>AI Systems Evaluation Analyst (Contract)</h3>
+            <p class="org">Handshake &middot; San Francisco, CA</p>
+            <p class="dates"><time datetime="2026-01">January 2026</time> &ndash; Present</p>
+            <ul class="squareList">
+                <li>Evaluated LLM outputs across diverse prompt sets, assessing accuracy, consistency, and performance on edge cases.</li>
+                <li>Analyzed failure modes and developed targeted test cases to improve evaluation coverage and model behavior assessment.</li>
+                <li>Conducted research and documented findings to support structured AI testing, benchmarking, and iterative improvement.</li>
+            </ul>
+        </article>
+
+        <article>
+            <h3>Technology Services Assistant (Remote)</h3>
+            <p class="org">Aspire High Youth Development Inc &middot; Brick, NJ</p>
+            <p class="dates"><time datetime="2025-07">July 2025</time> &ndash; <time datetime="2026-06">June 2026</time></p>
+            <ul class="squareList">
+                <li>Diagnosed and repaired 50+ computer systems and electronic devices, ensuring 100% operational reliability across lab and office environments.</li>
+                <li>Assisted in configuring and maintaining network and hardware systems for 100+ users, applying principles of circuit analysis and device integration.</li>
+                <li>Collaborated with a team of 5 engineers and IT specialists to implement hardware upgrades and optimize system performance, reducing downtime by 20%.</li>
+            </ul>
+        </article>
+        </div>
+    </section>
+
+    <!-- Projects: clickable cards that jump to the portfolio page -->
+    <section class="forwardCard">
+        <h2 id="projects" class="sectionToggle" tabindex="0">Personal Projects</h2>
+        <div class="projectGrid">
+            <a href="portfolio.html#daedalus" class="fragmentAnchor">
+                <article class="projectCard">
+                    <h3>Project Daedalus / Micro Mouse</h3>
+                    <p class="dates"><time datetime="2025-09">Sep 2025</time> &ndash; <time datetime="2026-05">May 2026</time></p>
+                    <p>Autonomous maze-solving robot with sensor-based navigation and real-time pathfinding.</p>
+                </article>
+            </a>
+            <a href="portfolio.html#smarthome" class="fragmentAnchor">
+                <article class="projectCard">
+                    <h3>Smart Home Automation System</h3>
+                    <p class="dates"><time datetime="2025-12">Dec 2025</time> &ndash; <time datetime="2026-04">Apr 2026</time></p>
+                    <p>IoT appliance control with ESP8266 NodeMCU, relays, and environmental sensors.</p>
+                </article>
+            </a>
+            <a href="portfolio.html#antenna" class="fragmentAnchor">
+                <article class="projectCard">
+                    <h3>Antenna Radiation Pattern Visualization</h3>
+                    <p class="dates"><time datetime="2025-10">Oct 2025</time> &ndash; <time datetime="2026-04">Apr 2026</time></p>
+                    <p>MATLAB polar and gain plots analyzing directivity and field distribution.</p>
+                </article>
+            </a>
+            <a href="portfolio.html#buck" class="fragmentAnchor">
+                <article class="projectCard">
+                    <h3>DC-DC Buck Converter Simulation</h3>
+                    <p class="dates"><time datetime="2025-10">Oct 2025</time> &ndash; <time datetime="2026-04">Apr 2026</time></p>
+                    <p>MATLAB/Simulink model of PWM voltage regulation, switching, and output ripple.</p>
+                </article>
+            </a>
+        </div>
+        <p class="cardHint">Click a project card to see details and photos on the portfolio page.</p>
+    </section>
+
+    <!-- Skills: data table + custom-bullet list -->
+    <section class="forwardCard">
+        <h2 id="skills" class="sectionToggle" tabindex="0">Skills and Applications</h2>
+
+        <table>
+            <caption>Technical Skills Summary</caption>
+            <thead>
+                <tr>
+                    <th id="category">Category</th>
+                    <th id="tools">Tools</th>
+                    <th id="applied">Applied In</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td headers="category">Design &amp; CAD</td>
+                    <td headers="tools">AutoCAD, KiCad, ExpressPCB/SCH</td>
+                    <td headers="applied">Electrical drawings, PCB layouts</td>
+                </tr>
+                <tr>
+                    <td headers="category">Simulation</td>
+                    <td headers="tools">MATLAB, Simulink, LTSpice, Multisim</td>
+                    <td headers="applied">Antenna visualization, buck converter, circuit labs</td>
+                </tr>
+                <tr>
+                    <td headers="category">Embedded</td>
+                    <td headers="tools">Arduino IDE, ESP8266 NodeMCU</td>
+                    <td headers="applied">Project Daedalus, Smart Home Automation</td>
+                </tr>
+                <tr>
+                    <td headers="category">Languages</td>
+                    <td headers="tools applied" colspan="2">Bilingual &ndash; Arabic &amp; English</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <ul class="customList">
+            <li><b>AutoCAD:</b> Created precise 2D electrical drawings, system layouts, and documentation.</li>
+            <li><b>MATLAB:</b> Data analysis, circuit simulation, and signal processing to model electrical system behavior.</li>
+            <li><b>LTSpice &amp; Multisim:</b> Designed, simulated, and verified analog and digital circuits; ran transient, AC, and DC simulations to optimize amplifier, power supply, and filter performance.</li>
+            <li><b>Arduino IDE:</b> Programmed and debugged microcontroller systems for automation, sensor data acquisition, and embedded control.</li>
+            <li><b>KiCad &amp; ExpressPCB:</b> Designed, routed, and tested PCB layouts for prototypes, focusing on signal integrity and component placement.</li>
+            <li><b>Arabic &amp; English:</b> Communicated technical information across diverse teams for documentation, testing, and problem-solving.</li>
+        </ul>
+    </section>
+
+    <!-- Education: definition list -->
+    <section class="forwardCard">
+        <h2 id="education" class="sectionToggle" tabindex="0">Education</h2>
+        <dl>
+            <dt>New York Institute of Technology &ndash; Manhattan and Old Westbury, NY</dt>
+            <dd>Bachelor of Science, Electrical and Computer Engineering Technology</dd>
+            <dd class="dates"><time datetime="2023-09">September 2023</time> &ndash; <time datetime="2027-04">April 2027</time></dd>
+            <dd>GPA: 3.8 &middot; Presidential Honor List 2025 &middot; NSF FASTRAC Scholarship Recipient</dd>
+            <dd>Relevant Coursework: Circuit Analysis, Digital Electronics, Microcomputers, Communication Circuits</dd>
+            <dd>Leadership: Project Manager, NYIT IEEE Student Branch</dd>
+        </dl>
+        <p><em>References available upon request.</em></p>
+    </section>
+
+    <!-- Contact form -->
+    <section class="forwardCard contactCard">
+        <h2 id="contact" class="sectionToggle" tabindex="0">Contact Me</h2>
+        <form action="mailto:rmoham30@nyit.edu" method="post" enctype="text/plain">
+            <fieldset>
+                <legend>Send a Message</legend>
+
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="Your full name" required tabindex="1">
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" required tabindex="2">
+
+                <label for="phone">Phone (optional)</label>
+                <input type="tel" id="phone" name="phone" placeholder="500-555-0000" tabindex="3">
+
+                <label for="reason">Reason for Contact</label>
+                <select id="reason" name="reason" tabindex="4">
+                    <option value="job">Job Opportunity</option>
+                    <option value="internship">Internship</option>
+                    <option value="project">Project Collaboration</option>
+                    <option value="other">Other</option>
+                </select>
+
+                <p class="radioLabel">Preferred Reply Method</p>
+                <input type="radio" id="replyEmail" name="replyMethod" value="email" checked tabindex="5">
+                <label for="replyEmail" class="inline">Email</label>
+                <input type="radio" id="replyPhone" name="replyMethod" value="phone" tabindex="6">
+                <label for="replyPhone" class="inline">Phone</label>
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" placeholder="Tell me about the role or project..." required tabindex="7"></textarea>
+            </fieldset>
+
+            <div class="buttonBox">
+                <input type="submit" value="Send" tabindex="8">
+                <input type="reset" value="Clear" tabindex="9">
+            </div>
+        </form>
+        <a class="backToTop" href="#banner">Jump to Top of Page &uarr;</a>
+        <a class="backToTop" href="#navigation">Jump to Navigation</a>
+    </section>
+
+</main>
+
+<!-- Back-to-top button: shown by app.js after scrolling down -->
+<a href="#banner" class="toTopBtn" title="Back to top">&uarr;</a>
+
+<!-- ===== FOOTER (last element in body) ===== -->
+<footer id="contactinfo">
+    <p>&copy; <span id="year">2026</span> Rida Mohamed</p>
+    <p><a href="mailto:rmoham30@nyit.edu">Contact: rmoham30@nyit.edu</a></p>
+    <p><time datetime="2026-12-05">Last Modified 2026-12-05</time></p>
+</footer>
+</body>
+</html>
